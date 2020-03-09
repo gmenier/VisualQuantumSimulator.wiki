@@ -2,7 +2,7 @@ QSim is a very light set of classes in Scala to provide a way to experiment and 
 
 The dependencies are kept minimal : no hudge linear algebra libraries are needed (It only uses pdfbox to provide a pdf output of the trace - so you can study your design quietly with a pen and a coffee).
 
-Let's dive into some examples : 
+Let's dive into one simple example : 
 
       val rr = QReg(3)
 
