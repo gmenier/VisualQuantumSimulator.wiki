@@ -52,5 +52,10 @@ After each gate application, you'll see the circuit growing and the different pr
 and the last one : 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im4.jpg)
 
-The angles are displayed in degrees (but you can change that). The Quantum gate **D** is not a gate at all : it is the measure of the QBit ('D'etermining its value). After a** D**, no gate is possible anymore, thus cutting the wire for this QBit.
+The angles are displayed in degrees (but you can change that). The Quantum gate **D** is not a gate at all : it is the measure of the QBit ('D'etermining its value). After a **D**, no gate is possible anymore, thus cutting the wire for this QBit.
+
+The simulator generates a trace in the console, but also a trace in a 'images' directory. For each step, a picture of the states is provided : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/s1.jpg)
+
 
