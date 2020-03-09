@@ -1,25 +1,45 @@
 QSim is a very light set of classes in Scala to provide a way to experiment and learn about Quantum Computing.
 
-The dependecies are minimal : the code is almost self contained (no hudge linear algebra libraries are needed). It uses pdfbox to provide a pdf output of the trace.
+The dependencies are kept minimal : no hudge linear algebra libraries are needed (It only uses pdfbox to provide a pdf output of the trace - so you can study your design quietly with a pen and a coffee).
 
-Let's dive in examples : 
+Let's dive into some examples : 
 
-`      val rr: QReg = QReg(3)
-      rr.drawAll()
-      rr.pdf("teleport.pdf")
-      rr.trace(2)
-      rr - H(1) - C( X(2), 1)
+      val rr = QReg(3)
+
+      rr.pdf("teleport.pdf"); rr.trace(2)
+
+      rr - H(1) - C(X(2), 1)
       rr - H(0) - Rz(0, 45) - H(0)
       rr - C(X(1), 0) - H(0)
       rr - D(0) - D(1)
+
       val alice = rr.readQbit(0)
       val ep = rr.readQbit(1)
       if (ep == 1) rr - X(2)
       if (alice == 1) rr - Z(2)
+
       rr - H(2) - Rz(2, -45) - H(2)
       rr - D(2)
-      rr.end()`
 
+      rr.end()
+
+This is the well-know example of teleportation in Quantum computing.
+
+**QReg(3)** initiates a 3 Qbits register.
+
+The two following instructions set the register into a trace state : each quantum operator will trigger an output in the console and in a pdf file.
+
+The symbol - is the wire in Quantum shematics. The mini DSL languages is used to provide a sequence of operators.
+
+**rr - H(1) - C(X(2), 1)**
+
+is the application of a Hadamard gate on QBit #1 (starting with the QBit #0) then a CNot applied on the QBit #2 with a condition on the QBit #1. You may of course, go on with application of gates on the same line, or (for readability) start a new line.
+
+The **if**, **val** (etc..) instructions are Scala's. The gates are only triggered by the **-** symbols.
+
+The simulation ends with, well, **.end()**.
+
+Let's see the output since it is a trace.
 
 
 
