@@ -1,4 +1,4 @@
-QSim is a very light set of classes in Scala to provide a way to experiment and learn about Quantum Computing.
+QSim is a light set of classes in Scala to provide a way to experiment and learn about Quantum Computing.
 
 The dependencies are kept minimal : no hudge linear algebra libraries are needed (It only uses pdfbox to provide a pdf output of the trace - so you can study your design quietly with a pen and a coffee).
 
@@ -76,4 +76,6 @@ Only two register values are possible : 0 and 6 (more or less with the same prob
 
 You may have noticed some white and black dots on the circle for the QBit #1 (the middle circle). This show that the QBit #1 is a driver for a Conditionnal gate (for instance a CNot). The dot is white (on) for the states actually involved in the condition, and black (off) for the states that do not.
 
+A pdf file is also generated, so you may print the full trace to analyze you quantum algorithm.
 
+![](http://gildas.mezzotint.fr/export/wiki_qsim/pdf.jpg)
