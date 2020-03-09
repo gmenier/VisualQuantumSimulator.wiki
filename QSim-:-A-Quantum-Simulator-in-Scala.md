@@ -74,3 +74,6 @@ Let see another picture :
 
 Only two register values are possible : 0 and 6 (more or less with the same probability). Some number are underlined : this means that, for this steps, these states have changed.
 
+You may have noticed some white and black dots on the circle for the QBit #1 (the middle circle). This show that the QBit #1 is a driver for a Conditionnal gate (for instance a CNot). The dot is white (on) for the states actually involved in the condition, and black (off) for the states that do not.
+
+
