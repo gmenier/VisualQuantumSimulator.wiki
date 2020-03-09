@@ -58,4 +58,11 @@ The simulator generates a trace in the console, but also a trace in a 'images' d
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/s1.jpg)
 
+Each value of the Quantum register is depicted as a circle. The inner blue circle a a surface proportionnal to the probability. In the previous picture, only the value 0 is possible. 
+
+You may wonder what the red and green outer circles mean : each circle stands for the bit driven by the related QBit. The inner circle is for the QBit #0, then the outer circle is for the QBit #1 and the mots outer circle is for the #2. 
+
+So for the value 0, or 000, each circle hold a bit of value 0 (red), brought by each QBit.
+
+Green stands for 1. So, for instance, the value 5 of the Quantum register, is made of 101 or, 1 for the inner circle (QBit #0 should be 1), 0 for the following circle (red or 0 for the QBit #1) and 1 (green for the last QBit #2 or for the outer circle). Reading the circles, let you actually see the binary encoding and the influence of each QBit on the register's value.
 
