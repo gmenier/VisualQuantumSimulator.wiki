@@ -68,3 +68,7 @@ So for the value 0, or 000, each circle hold a bit of value 0 (red), brought by 
 
 Green stands for 1. So, for instance, the value 5 of the Quantum register, is made of 101 or, 1 for the inner circle (QBit #0 should be 1), 0 for the following circle (red or 0 for the QBit #1) and 1 (green for the last QBit #2 or for the outer circle). Reading the circles, let you actually see the binary encoding and the influence of each QBit on the register's value.
 
+Let see another picture : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/s3.jpg)
+
