@@ -43,3 +43,5 @@ Let's see the output since it is a trace.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im1.jpg)
 
+The upper part is the quantum circuit. Each QBit starts with a pure state (0). In the lower part, you can see the state of the register. 
+
