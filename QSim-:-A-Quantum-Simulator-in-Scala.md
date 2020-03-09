@@ -43,5 +43,12 @@ Let's see the output since it is a trace.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im1.jpg)
 
-The upper part is the quantum circuit. Each QBit starts with a pure state (0). In the lower part, you can see the state of the register. 
+The upper part is the quantum circuit. Each QBit starts with a pure state (0). In the lower part, you can see the state of the register : the value is under the 'V'. It is 0. With the probability of 1 (the blue bar at the left). With not phase (the yellow bar). You can also see the complex notation right (and the Euler notation).
+
+After each gate application, you'll see the circuit growing and the different probabilities and phases of the register'e state : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/im2.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/im3.jpg)
+and the last one : 
+![](http://gildas.mezzotint.fr/export/wiki_qsim/im4.jpg)
 
