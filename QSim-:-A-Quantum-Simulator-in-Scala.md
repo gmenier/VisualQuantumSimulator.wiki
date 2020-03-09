@@ -72,3 +72,5 @@ Let see another picture :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/s3.jpg)
 
+Only two register values are possible : 0 and 6 (more or less with the same probability). Some number are underlined : this means that, for this steps, these states have changed.
+
