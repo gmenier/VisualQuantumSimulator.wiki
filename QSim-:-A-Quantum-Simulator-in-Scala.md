@@ -39,13 +39,13 @@ The **if**, **val** (etc..) instructions are Scala's. The gates are only trigger
 
 The simulation ends with, well, **.end()**.
 
-Let's see the output since it is a trace.
+Let's see the output of a trace.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im1.jpg)
 
-The upper part is the quantum circuit. Each QBit starts with a pure state (0). In the lower part, you can see the state of the register : the value is under the 'V'. It is 0. With the probability of 1 (the blue bar at the left). With not phase (the yellow bar). You can also see the complex notation right (and the Euler notation).
+The upper part is the quantum circuit. Each QBit starts with a pure state (0). In the lower part, you can see the state of the register : the value is under the 'V'. It is 0 with the probability of 1 (the blue bar at the left), with no phase (the yellow bar). You can also see the complex notation right (and the Euler notation).
 
-After each gate application, you'll see the circuit growing and the different probabilities and phases of the register'e state : 
+After each gate application, you can see the circuit growing and the different probabilities and phases of the register's state : 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im2.jpg)
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im3.jpg)
@@ -60,9 +60,9 @@ The simulator generates a trace in the console, but also a trace in a 'images' d
 
 Each value of the Quantum register is depicted as a circle. Here, for a quantum register of 3 QBits, you may find one of 8 values. 
 
-The inner blue circle a a surface proportionnal to the probability. In the previous picture, only the value 0 is possible. 
+The inner blue circle has a surface proportionnal to the probability. In the previous picture, only the value 0 is possible. 
 
-You may wonder what the red and green outer circles mean : each circle stands for the bit driven by the related QBit. The inner circle is for the QBit #0, then the outer circle is for the QBit #1 and the mots outer circle is for the #2. 
+You may wonder what the red and green outer circles mean : each circle stands for the bit driven by the related QBit. The inner circle is for the QBit #0, then the outer circle is for the QBit #1 and the most outer circle is for the #2. 
 
 So for the value 0, or 000, each circle hold a bit of value 0 (red), brought by each QBit.
 
