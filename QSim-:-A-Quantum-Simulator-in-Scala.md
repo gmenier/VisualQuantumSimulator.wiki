@@ -41,5 +41,5 @@ The simulation ends with, well, **.end()**.
 
 Let's see the output since it is a trace.
 
-
+![](http://gildas.mezzotint.fr/export/wiki_qsim/im1.jpg)
 
