@@ -27,14 +27,8 @@ This is the well-know example of teleportation in Quantum computing.
 
 This is the circuit generated automatically by VQS : 
 
- QBit
-   #  v
-   0: 0>—————H—Rz————H—•—H—D 1                     
-                       │                           
-   1: 0>—H—•———————————X———————D 0                 
-           │                                       
-   2: 0>———X———————————————————————Z—H—Rz————H—D 0 
-               45.0                    -45.0       
+
+     
 
 Let's see some of the instruction. If you already know about Quantum Computing, this should be obvious. If not, don't worry - have a look at the tutorial.
 
