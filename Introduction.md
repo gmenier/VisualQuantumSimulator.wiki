@@ -27,7 +27,7 @@ This is the well-know example of teleportation in Quantum computing.
 
 This is the circuit generated automatically by VQS : 
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/im4 .jpg)     
+![](http://gildas.mezzotint.fr/export/wiki_qsim/im4.jpg)     
 
 Let's see some of the instructions. If you already know about Quantum Computing, this should be obvious. If not, don't worry, and don't give up yet - have a look at the tutorials.
 
@@ -47,16 +47,16 @@ The simulation ends with, well, **.end()**.
 
 Let's see the output of a trace.
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/im1 .jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/im1.jpg)
 
 The upper part is the quantum circuit. Each QBit starts with a pure state (0). In the lower part, you can see the state of the register : the value is under the 'V'. It is 0 with the probability of 1 (the blue bar at the left), with no phase (the yellow bar). You can also see the complex notation right (and the Euler notation).
 
 After each gate application, you can see the circuit growing and the different probabilities and phases of the register's state : 
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/im2 .jpg)
-![](http://gildas.mezzotint.fr/export/wiki_qsim/im3 .jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/im2.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/im3.jpg)
 and the last one : 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/im4 .jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/im4.jpg)
 
 The angles are displayed in degrees (but you can change that). The Quantum gate **<** is not a gate at all : it is the (one of the) measure of the QBit. After a **<**, no gate is possible anymore, thus cutting the wire for this QBit.
 
