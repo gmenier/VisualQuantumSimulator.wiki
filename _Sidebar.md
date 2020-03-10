@@ -1,5 +1,5 @@
 * [Home](https://github.com/gmenier/VisualQuantumSimulator/wiki/Home)
-  * [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
+  * [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/Introduction)
   * [Usage](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
     * [Tutorial mode](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
     * [Init mode](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
