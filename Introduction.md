@@ -29,7 +29,7 @@ This is the circuit generated automatically by VQS :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im4.jpg)     
 
-Let's see some of the instruction. If you already know about Quantum Computing, this should be obvious. If not, don't worry - have a look at the tutorial.
+Let's see some of the instructions. If you already know about Quantum Computing, this should be obvious. If not, don't worry, and don't give up yet - have a look at the tutorials.
 
 **QReg(3)** initiates a 3 Qbits register.
 
