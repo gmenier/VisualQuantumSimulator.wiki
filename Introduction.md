@@ -86,7 +86,9 @@ The white bar orientation is for the phase of each value :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/s7.jpg)
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/s3.jpg)
+After the reading of a QBit, some values are discarded and the circle is cut to show that the value is possible definitively :
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/s6.jpg)
 
 A pdf file is also generated, so you may print the full trace to analyze you quantum algorithm.
 
