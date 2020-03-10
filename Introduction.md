@@ -84,7 +84,7 @@ You may have noticed some white and black dots on the circle for the QBit #1 (th
 
 The white bar orientation is for the phase of each value : 
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/s7.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/s5.jpg)
 
 After the reading of a QBit, some values are discarded and the circle is cut to show that the value is possible definitively :
 
