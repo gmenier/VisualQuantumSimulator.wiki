@@ -1,4 +1,3 @@
-**Welcome to the VQSim wiki!**
 
 VQSim is a _lightweight_ Quantum Simulator written in Scala.
 
