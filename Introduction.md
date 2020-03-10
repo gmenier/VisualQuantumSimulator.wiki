@@ -82,6 +82,12 @@ Only two register values are possible : 0 and 6 (more or less with the same prob
 
 You may have noticed some white and black dots on the circle for the QBit #1 (the middle circle). This show that the QBit #1 is a driver for a Conditionnal gate (for instance a CNot). The dot is white (on) for the states actually involved in the condition, and black (off) for the states that do not.
 
+The white bar orientation is for the phase of each value : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/s7.jpg)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/s3.jpg)
+
 A pdf file is also generated, so you may print the full trace to analyze you quantum algorithm.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/pdf.jpg)
