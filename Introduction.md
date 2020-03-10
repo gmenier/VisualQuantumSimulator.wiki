@@ -1,4 +1,4 @@
-QSim is a light set of classes in Scala to provide a way to experiment and learn about Quantum Computing.
+VQS is a light set of classes in Scala to provide a way to experiment and learn about Quantum Computing.
 
 The dependencies are kept minimal : no hudge linear algebra libraries are needed (It only uses pdfbox to provide a pdf output of the trace - so you can study your design quietly with a pen and a coffee).
 
