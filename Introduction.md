@@ -6,6 +6,8 @@ The dependencies are kept minimal : no hudge linear algebra libraries are needed
 
 Let's dive into one simple example : 
 
+      import QReg._
+
       val rr = QReg(3)
 
       rr.pdf("teleport.pdf"); rr.trace(2)
