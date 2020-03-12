@@ -1,6 +1,8 @@
 
 VQSim is a _lightweight_ Quantum Simulator written in Scala.
 
+![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
+
 It provides many trace views to help you get a graphical glimpse of internal processes involves in quantum computations.
 
 Easy to use thanks to a Scala DSL.
