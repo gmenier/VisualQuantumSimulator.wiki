@@ -12,15 +12,18 @@ Applies H only on the first QBit.
 
 The following instruction applies H on all QBits
 
-      rr - H()
+example :       rr - H()
 
 Or, you may write : 
 
-      rr - H(All)
+example :       rr - H(All)
 
 
 
 **Inversion X(#QBit) or X() or X(All)**
+
+      rr - X()
+
 
 **Y(#QBit) or Y() or Y(All)**
 
