@@ -1,9 +1,9 @@
 Some gates or circuits are generated using a Scala algorithm. This is, for instance the case for the Quantum Fourier Algorithm which involves many different basic gates.
 
-    def qft(thisR: QReg): Unit = {
-      val s  = thisR.nbQbits -1
+    def qft(thisR: QReg): Unit = { // user designed Quantum Fourier Transform
+      val s  = thisR.nbQbits -1  // how many QBits
       for( i <- 0 until s) {
-        thisR - H(s - i)
+        thisR - H(s - i)  // creates a Hadamard
         var minAngle: Double = 90/math.pow(2,i)
         for(j <- 0 to i) {
           thisR - C(Rz(s-j, minAngle), s-i-1)
