@@ -26,3 +26,16 @@ This generates the following quantum circuit :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
+So, in
+
+    rr - F("QFT",  qft, "qft1")
+
+the first argument ("QFT") is the name of the function (it appears in the output of the circuit in the trace)
+the second argument is the function to call (as Scala is a functionnal language)
+the third argument is a comment to display (again, see the output of the circuit above).
+
+As you can see, this function introduced here, is supposed to be used in a degree state for the register.
+
+You may want to deal with radians too, so you can change the definition by : 
+
+
