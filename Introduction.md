@@ -1,4 +1,6 @@
-VQS is a light set of classes in Scala to provide a way to experiment and learn about Quantum Computing.
+VQS is a _lightweight_ simple Schrödinger full state simulator written in Scala.
+
+It provides a light set of classes in Scala to provide a way to experiment and learn about Quantum Computing.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
