@@ -23,3 +23,6 @@ And you can use this definition in you design, using a **Function Gate** :
 
 This generates the following quantum circuit : 
 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
+
