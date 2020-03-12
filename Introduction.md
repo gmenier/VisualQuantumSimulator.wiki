@@ -41,12 +41,15 @@ The two following instructions set the register into a trace state : each quantu
 
 The symbol " - " is the wire in Quantum shematics. The mini DSL languages is used to provide a sequence of operators.
 
-**rr - H(1) - C(X(2), 1)**
+
+      rr - H(1) - C(X(2), 1)
 
 is the application of a Hadamard gate on QBit #1 (starting with the QBit #0) then a CNot applied on the QBit #2 with a condition on the QBit #1. You may of course, go on with application of gates on the same line, or (for readability) start a new line.
 
 The **if**, **val** (etc..) instructions are Scala's. The gates are only triggered by the **-** symbols.
 
+
+      rr.end()
 The simulation ends with, well, **.end()**.
 
 Let's see the output of a trace.
