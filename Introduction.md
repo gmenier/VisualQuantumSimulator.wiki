@@ -41,15 +41,14 @@ The two following instructions set the register into a trace state : each quantu
 
 The symbol " - " is the wire in Quantum shematics. The mini DSL languages is used to provide a sequence of operators.
 
-
       rr - H(1) - C(X(2), 1)
 
 is the application of a Hadamard gate on QBit #1 (starting with the QBit #0) then a CNot applied on the QBit #2 with a condition on the QBit #1. You may of course, go on with application of gates on the same line, or (for readability) start a new line.
 
 The **if**, **val** (etc..) instructions are Scala's. The gates are only triggered by the **-** symbols.
 
-
       rr.end()
+
 The simulation ends with, well, **.end()**.
 
 Let's see the output of a trace.
@@ -65,7 +64,11 @@ After each gate's application, you can see the circuit growing and the different
 and the last one : 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im4.jpg)
 
-The angles are displayed in degrees (but you can change that). The Quantum gate **<** is not a gate at all : it is (one of) the measure of the QBit. After a **<**, no gate is possible anymore, thus cutting the wire for this QBit (as seen in the output)
+The angles are displayed in degrees (but you can change that). The Quantum gate **<** is not a gate at all : it is (one of) the measure of the QBit. 
+
+      rr - <(0) - <(1)
+
+After a **<**, no gate is possible anymore, thus cutting the wire for this QBit (as seen in the output)
 
 The simulator generates a trace in the console, but also a trace in an 'images' directory. For each step, a picture of the states is provided as a jpg : 
 
@@ -104,3 +107,7 @@ After the reading of a QBit, some values are discarded and the circle is cut to 
 A pdf file is also generated, so you may print the full trace to analyze you quantum algorithm.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/pdf.jpg)
+
+So the main idea of this library is to provide a simple way to experiment and learn with simple quantum circuits - and see what happens.
+
+
