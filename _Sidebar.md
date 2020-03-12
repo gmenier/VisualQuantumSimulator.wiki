@@ -1,6 +1,6 @@
 * [Home](https://github.com/gmenier/VisualQuantumSimulator/wiki/Home)
   * [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/Introduction)
-  * [Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
+  * [Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Quantum-Gates)
   * [Tutorial](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
     * [Tutorial mode](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
     * [Init mode](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
