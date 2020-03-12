@@ -1,4 +1,4 @@
-The following basis gates are provided (see the QOperator class).
+The following basis gates (one QBits) are provided (see the QOperator class).
 
 **Hadamard H(#QBit) or H() or H(All)**
 
@@ -51,9 +51,16 @@ is a Phase (Z) of -45°
       rr - mT()
 
 **Rx(#QBit, angle) or Rx(All, angle) or Rx(o_= angle)**
-is a X rotation
+is a X rotation. 
 
       rr - Rx(0,45)
+
+Angle is degrees : if you want to use radians, it is possible to switch using the following instructions : 
+
+      rr.setDegrees()
+
+      rr.setRadians()
+
 
 **Ry(#QBit, angle) or Ry(All, angle) or Ry(o_= angle)**
 is a Y rotation
