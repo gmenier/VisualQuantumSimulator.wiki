@@ -31,11 +31,15 @@ This is the circuit generated automatically by VQS :
 
 Let's see some of the instructions. If you already know about Quantum Computing, this should be obvious. If not, don't worry, and don't give up yet - have a look at the tutorials.
 
+     val rr = QReg(3)
+
 **QReg(3)** initiates a 3 Qbits register.
 
-The two following instructions set the register into a trace state : each quantum operator will trigger an output in the console and in a pdf file.
+      rr.pdf("teleport.pdf"); rr.trace(2)
 
-The symbol - is the wire in Quantum shematics. The mini DSL languages is used to provide a sequence of operators.
+The two following instructions set the register into a trace state : each quantum operator will trigger an output in the console and in a pdf file. If you do not want to trace the circuit, just discard these two instructions.
+
+The symbol " - " is the wire in Quantum shematics. The mini DSL languages is used to provide a sequence of operators.
 
 **rr - H(1) - C(X(2), 1)**
 
