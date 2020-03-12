@@ -1,1 +1,25 @@
 Some gates or circuits are generated using a Scala algorithm. This is, for instance the case for the Quantum Fourier Algorithm which involves many different basic gates.
+
+    def qft(thisR: QReg): Unit = {
+      val s  = thisR.nbQbits -1
+      for( i <- 0 until s) {
+        thisR - H(s - i)
+        var minAngle: Double = 90/math.pow(2,i)
+        for(j <- 0 to i) {
+          thisR - C(Rz(s-j, minAngle), s-i-1)
+          minAngle = minAngle + minAngle
+        }
+      }
+      thisR - H(0)
+      // swaps
+      for(i <- 0 until (s/2+1)) {
+        if (i != (s-i)) thisR - Swap(i, s-i)
+      }
+    } // qft
+
+And you can use this definition in you design, using a **Function Gate** : 
+
+    rr - F("QFT",  qft, "qft1")
+
+This generates the following quantum circuit : 
+
