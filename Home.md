@@ -1,5 +1,5 @@
 
-VQSim is a _lightweight_ Quantum Simulator written in Scala.
+VQS is a _lightweight_ simple Schrödinger full state simulator written in Scala.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
