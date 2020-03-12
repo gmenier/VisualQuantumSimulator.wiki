@@ -114,7 +114,7 @@ A pdf file is also generated, so you may print the full trace to analyze you qua
 
 So the main idea of this library is to provide a simple way to experiment and learn with simple quantum circuits - and see what happens.
 
-See the next pages for further documentations.
+See the next pages for further documentation.
 
 If you want to dive in, you may have a look at the source code of the class QStudy : this is a collection of simple quantum algorithms.
 
