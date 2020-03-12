@@ -3,6 +3,4 @@
   * [Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Quantum-Gates)
   * [Tutorial](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
     * [Tutorial mode](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
-    * [Init mode](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
-    * [Command line modifiers](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
   * [Roadmap](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
