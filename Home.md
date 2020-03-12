@@ -1,5 +1,5 @@
 
-VQS is a _lightweight_ simple Schrödinger full state simulator written in Scala.
+VQS is a _lightweight_ simple Schrödinger full state simulator.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
