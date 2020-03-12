@@ -36,6 +36,9 @@ the third argument is a comment to display (again, see the output of the circuit
 
 As you can see, this function introduced here, is supposed to be used in a degree state for the register.
 
-You may want to deal with radians too, so you can change the definition by : 
+You may want to deal with radians too, so you can fix the definition using : 
+
+    var minAngle: Double = (if (thisR.isInRadians) math.Pi/2 else 90)/math.pow(2,i)
+
 
 
