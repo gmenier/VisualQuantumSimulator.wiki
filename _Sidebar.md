@@ -2,6 +2,7 @@
   * [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/Introduction)
   * [Basic Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Quantum-Gates)
   * [Macro Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/macroQuantum-Gates)
+  * [Config](https://github.com/gmenier/VisualQuantumSimulator/wiki/config)
   * [Tutorial](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
     * [Tutorial mode](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
   * [Roadmap](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
