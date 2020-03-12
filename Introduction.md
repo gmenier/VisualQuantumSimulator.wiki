@@ -55,16 +55,16 @@ Let's see the output of a trace.
 
 The upper part is the quantum circuit. Each QBit starts with a pure state (0). In the lower part, you can see the state of the register : the value is under the 'V'. It is 0 with the probability of 1 (the blue bar at the left), with no phase (the yellow bar). You can also see the complex notation right (and the Euler notation).
 
-After each gate application, you can see the circuit growing and the different probabilities and phases of the register's state : 
+After each gate's application, you can see the circuit growing and the different probabilities and phases of the register's state : 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im2.jpg)
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im3.jpg)
 and the last one : 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im4.jpg)
 
-The angles are displayed in degrees (but you can change that). The Quantum gate **<** is not a gate at all : it is the (one of the) measure of the QBit. After a **<**, no gate is possible anymore, thus cutting the wire for this QBit.
+The angles are displayed in degrees (but you can change that). The Quantum gate **<** is not a gate at all : it is (one of) the measure of the QBit. After a **<**, no gate is possible anymore, thus cutting the wire for this QBit (as seen in the output)
 
-The simulator generates a trace in the console, but also a trace in a 'images' directory. For each step, a picture of the states is provided : 
+The simulator generates a trace in the console, but also a trace in an 'images' directory. For each step, a picture of the states is provided as a jpg : 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/s1.jpg)
 
@@ -72,11 +72,15 @@ Each value of the Quantum register is depicted as a circle. Here, for a quantum 
 
 The inner blue circle has a surface proportionnal to the probability. In the previous picture, only the value 0 is possible. 
 
-You may wonder what the red and green outer circles mean : each circle stands for the bit driven by the related QBit. The inner circle is for the QBit #0, then the outer circle is for the QBit #1 and the most outer circle is for the #2. 
+You may wonder what the red and green outer circles mean : each circle stands for the bit driven by the related QBit. The inner circle is driven by QBit #0, then the outer circle is for the QBit #1 and the most outer circle is for the #2. 
+
+The color is for the QBit possible measure (0 = red, 1 = green).
 
 So for the value 0, or 000, each circle hold a bit of value 0 (red), brought by each QBit.
 
-Green stands for 1. So, for instance, the value 5 of the Quantum register, is made of 101 or, 1 for the inner circle (QBit #0 should be 1), 0 for the following circle (red or 0 for the QBit #1) and 1 (green for the last QBit #2 or for the outer circle). Reading the circles, let you actually see the binary encoding and the influence of each QBit on the register's value.
+Green stands for 1. So, for instance, the value 5 of the Quantum register, is made of 101 or, 1 for the inner circle (QBit #0 should be 1), 0 for the following circle (red or 0 for the QBit #1) and 1 (green for the last QBit #2 or for the outer circle). 
+
+Reading the circles, let you actually see the binary encoding and the influence of each QBit on the register's value.
 
 Let see another picture : 
 
