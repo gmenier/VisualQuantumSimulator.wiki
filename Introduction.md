@@ -82,7 +82,7 @@ Each value of the Quantum register is depicted as a circle. Here, for a quantum 
 
 The inner blue circle has a surface proportionnal to the probability. In the previous picture, only the value 0 is possible. 
 
-You may wonder what the red and green outer circles mean : each circle stands for the bit driven by the related QBit. The inner circle is driven by QBit #0, then the outer circle is for the QBit #1 and the most outer circle is for the #2. 
+You may wonder what the red and green outer circles mean : each circle stands for the bit driven by the related QBit. The inner circle is driven by QBit #0, then the middle circle is for the QBit #1 and the most outer circle is for the #2. 
 
 The color is for the QBit possible measure (0 = red, 1 = green).
 
