@@ -43,7 +43,7 @@ Let's see some of the instructions. If you already know about Quantum Computing,
 
 The two following instructions set the register into a trace state : each quantum operator will trigger an output in the console and in a pdf file. If you do not want to trace the circuit, just discard these two instructions.
 
-The symbol " - " is the wire in Quantum shematics. The mini DSL languages is used to provide a sequence of operators.
+The symbol " - " is the wire in Quantum shematics. A mini DSL language is used to express a sequence of operators.
 
       rr - H(1) - C(X(2), 1)
 
