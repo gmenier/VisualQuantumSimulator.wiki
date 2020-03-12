@@ -11,5 +11,6 @@ Exports the full traces as pdf documents (uses pdfbox)
 
 Based on a very limited set of classes (no hudge linear algebra libraries).
 
+(Gildas Ménier - Université de Bretagne Sud)
 
 
