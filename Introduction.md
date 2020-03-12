@@ -112,5 +112,8 @@ So the main idea of this library is to provide a simple way to experiment and le
 
 See the next pages for further documentations.
 
+If you want to dive in, you may have a look at the source code of the class QStudy : this is a collection of simple quantum algorithms.
+
+
 
 
