@@ -39,7 +39,7 @@ If you want to draw the inner circuit, the last argument should be true :
 
 With no last arguments (or false), the function is unfold : 
 
-    rr - F("QFT",  qft, "qft1", true) // or rr - F("QFT",  qft, "qft1", true)
+    rr - F("QFT",  qft, "qft1") // or rr - F("QFT",  qft, "qft1", expand = false)
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qftunfold.jpg)
 
@@ -54,5 +54,12 @@ let you send your param this way
       rr - F("QFT",  qft(myParam=25), "qft1")
 
 So you can build your own parametrized macro instructions.
+
+There is a last 'hidden' argument.
+
+With the previous call, a trace would output a report for each gate of the function. Sometimes, you don't want to trace the inner details of your own macros, so you just want to skip the trace this way : 
+
+
+      rr - F("QFT",  qft(myParam=25), "qft1", skipTrace = true)
 
 
