@@ -19,7 +19,7 @@ Some gates or circuits are generated using a Scala algorithm. This is, for insta
 
 And you can use this definition in you design, using a **Function Gate** : 
 
-    rr - F("QFT",  qft, "qft1")
+    rr - F("QFT",  qft, "qft1", true)
 
 This generates the following quantum circuit : 
 
@@ -28,13 +28,31 @@ This generates the following quantum circuit :
 
 So, in
 
-    rr - F("QFT",  qft, "qft1")
+    rr - F("QFT",  qft, "qft1", true)
 
 the first argument ("QFT") is the name of the function (it appears in the output of the circuit in the trace)
 the second argument is the function to call (as Scala is a functionnal language)
 the third argument is a comment to display (again, see the output of the circuit above).
+If you want to draw the inner circuit, the last argument should be true : 
 
+![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
+With no last arguments (or false), the function is unfold : 
 
+    rr - F("QFT",  qft, "qft1", true) // or rr - F("QFT",  qft, "qft1", true)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/qftunfold.jpg)
+
+This feature let you use this process to build your own macro instructions or macro circuits.
+
+Note that you can use the Scala functionnal currification to input some parameters. For instance the following definition : 
+
+    def qft(myParam: Int)(thisR: QReg): Unit = {
+  
+let you send your param this way
+
+      rr - F("QFT",  qft(myParam=25), "qft1")
+
+So you can build your own parametrized macro instructions.
 
 
