@@ -4,7 +4,7 @@ Some gates or circuits are generated using a Scala algorithm. This is, for insta
       val s  = thisR.nbQbits -1  // how many QBits
       for( i <- 0 until s) {
         thisR - H(s - i)  // creates a Hadamard
-        var minAngle: Double = 90/math.pow(2,i)
+        var minAngle: Double = (if (thisR.isInRadians) math.Pi/2 else 90)/math.pow(2,i
         for(j <- 0 to i) {
           thisR - C(Rz(s-j, minAngle), s-i-1)
           minAngle = minAngle + minAngle
@@ -34,11 +34,7 @@ the first argument ("QFT") is the name of the function (it appears in the output
 the second argument is the function to call (as Scala is a functionnal language)
 the third argument is a comment to display (again, see the output of the circuit above).
 
-As you can see, this function introduced here, is supposed to be used in a degree state for the register.
 
-You may want to deal with radians too, so you can fix the definition using : 
-
-    var minAngle: Double = (if (thisR.isInRadians) math.Pi/2 else 90)/math.pow(2,i)
 
 
 
