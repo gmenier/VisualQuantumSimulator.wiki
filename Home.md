@@ -1,5 +1,5 @@
 
-VQS is an universal lightweight Schrödinger full state simulator. It is designed to provide an inner view of the quantum computing mechanisms.
+VQS is an universal lightweight Schrödinger full state simulator. 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
