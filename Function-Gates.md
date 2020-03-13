@@ -4,7 +4,7 @@ Some gates or circuits are generated using a Scala algorithm. This is, for insta
       val s  = thisR.nbQbits -1  // how many QBits
       for( i <- 0 until s) {
         thisR - H(s - i)  // creates a Hadamard
-        var minAngle: Double = (if (thisR.isInRadians) math.Pi/2 else 90)/math.pow(2,i
+        var minAngle: Double = (if (thisR.isInRadians) math.Pi/2 else 90)/math.pow(2,i)
         for(j <- 0 to i) {
           thisR - C(Rz(s-j, minAngle), s-i-1)
           minAngle = minAngle + minAngle
