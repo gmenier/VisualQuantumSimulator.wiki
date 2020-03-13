@@ -1,4 +1,5 @@
 The following basis gates (one QBits) are provided (see the QOperator class).
+Most of the operators need the number of the involved QBit in the register (starting with 0). The symbol All means 'all Qbits' - you can omit it.
 
 **Hadamard H(#QBit) or H() or H(All)**
 
