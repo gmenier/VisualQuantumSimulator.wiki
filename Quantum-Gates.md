@@ -51,7 +51,7 @@ is a Phase (Z) of -45°
 
       rr - mT()
 
-**Rx(#QBit, angle) or Rx(All, angle) or Rx(o_= angle)**
+**Rx(#QBit, angle) or Rx(All, angle) or Rx(angle = )**
 is a X rotation. 
 
       rr - Rx(0,45)
@@ -63,12 +63,12 @@ Angle is degrees : if you want to use radians, it is possible to switch using th
       rr.setRadians()
 
 
-**Ry(#QBit, angle) or Ry(All, angle) or Ry(o_= angle)**
+**Ry(#QBit, angle) or Ry(All, angle) **
 is a Y rotation
 
       rr - Ry(All, 90)
 
-**Rz(#QBit, angle) or Rz(All, angle) or Rz(o_= angle)**
+**Rz(#QBit, angle) or Rz(All, angle) **
 is a Z rotation
 
 
