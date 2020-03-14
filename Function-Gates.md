@@ -24,7 +24,7 @@ In the previous line, a predefined function QOperator.qft is used. You can find 
       }
     } // qft
 
-You can use this definition in you design, using a **Function Gate** : 
+You can use this definition in your design, with a **Function Gate** : 
 
     rr - F("QFT",  qft, "qft1", true)
 
