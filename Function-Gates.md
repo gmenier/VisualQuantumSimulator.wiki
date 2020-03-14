@@ -37,7 +37,7 @@ If you want to draw the inner circuit, the last argument should be true :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
-With no last arguments (or false), the function is unfold : 
+With no last arguments (or false), the function will unfold : 
 
     rr - F("QFT",  qft, "qft1") // or rr - F("QFT",  qft, "qft1", expand = false)
 
