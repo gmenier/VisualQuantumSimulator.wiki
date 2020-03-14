@@ -2,9 +2,9 @@ Some gates or circuits are generated using a Scala algorithm. This is, for insta
 
     rr - F("QFT",  QOperator.qft)
    
-The gate F is not really a standard Quantum Gate : it calls a function written in Scala. These function uses the current QReg as parameter and applies the operator (including other F) on it.
+The gate F is not really a standard Quantum Gate : it calls a function written in Scala. This function uses the current QReg as parameter and applies the operator (including other F) on it.
 
-In the previous line, a predefined function QOperator.qft is used. You can find this definition in the QOperator.scala file, in the object definition : 
+In the previous line, a predefined function QOperator.qft is used. You can find this definition in the QOperator.scala file, in the object definition. You can, of course, provide your own function and call it using this scheme : 
 
 
     def qft(thisR: QReg): Unit = { // user designed Quantum Fourier Transform
