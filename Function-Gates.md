@@ -1,5 +1,12 @@
 Some gates or circuits are generated using a Scala algorithm. This is, for instance the case for the Quantum Fourier Algorithm which involves many different basic gates.
 
+    rr - F("QFT",  QOperator.qft)
+   
+The gate F is not really a standard Quantum Gate : it calls a function written in Scala. These function uses the current QReg as parameter and applies the operator (including other F) on it.
+
+In the previous line, a predefined function QOperator.qft is used. You can find this definition in the QOperator.scala file, in the object definition : 
+
+
     def qft(thisR: QReg): Unit = { // user designed Quantum Fourier Transform
       val s  = thisR.nbQbits -1  // how many QBits
       for( i <- 0 until s) {
@@ -17,7 +24,7 @@ Some gates or circuits are generated using a Scala algorithm. This is, for insta
       }
     } // qft
 
-And you can use this definition in you design, using a **Function Gate** : 
+You can use this definition in you design, using a **Function Gate** : 
 
     rr - F("QFT",  qft, "qft1", true)
 
