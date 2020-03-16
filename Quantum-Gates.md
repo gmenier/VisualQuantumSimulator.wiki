@@ -9,6 +9,7 @@ Most of the operators need the number of the involved QBit in the register (star
     rr - H(0)
     println(rr.render)
     
+![](http://gildas.mezzotint.fr/export/wiki_qsim/ch.jpg)
 
 Applies H only on the first QBit. 
 
