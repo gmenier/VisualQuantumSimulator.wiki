@@ -64,6 +64,8 @@ is a X rotation.
 
       rr - Rx(0,45)
 
+![](http://gildas.mezzotint.fr/export/wiki_qsim/rx.jpg)
+
 Angle is degrees : if you want to use radians, it is possible to switch using the following instructions : 
 
       rr.setDegrees()
