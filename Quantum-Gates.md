@@ -11,7 +11,7 @@ Most of the operators need the number of the involved QBit in the register (star
     
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/ch.jpg)
 
-Applies H only on the second QBit (#1). 
+Applies **H** only on the second QBit (#1). 
 
 The following instruction applies H on all QBits
 
@@ -25,9 +25,9 @@ Or, you may write :
 
 **Inversion X(#QBit) or X() or X(All)**
 
-      rr - X()
+      rr - X(0)
 
-Note that you can also write : 
+Note that you can also use **Not** instead of **X**: 
 
     import Vqs._
     val rr = QReg(3)
@@ -47,29 +47,29 @@ Note that you can also write :
       rr - Z(3)
 
 **S(#QBit) or S() or S(All)**
-is a Phase (Z) of 90°
+is a Phase (**Z**) of **90°**
 
       rr - S()
 
 **s(#QBit) or s() or s(All)**
-is a Phase (Z) of -90°
+is a Phase (**Z**) of **-90°**
 
       rr - s(All)
 
 **T(#QBit) or T() or T(All)**
-is a Phase (Z) of 45°
+is a Phase (**Z**) of **45°**
 
       rr - T(0)
 
 **t(#QBit) or t() or t(All)**
-is a Phase (Z) of -45°
+is a Phase (**Z**) of **-45°**
 
       rr - t(2)
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/ct2.jpg)
 
 **Rx(#QBit, angle) or Rx(All, angle) or Rx(angle = )**
-is a X rotation. 
+is a **X** rotation. 
 
       rr - Rx(0,45)
 
@@ -83,12 +83,12 @@ Angle is degrees : if you want to use radians, it is possible to switch using th
 
 
 **Ry(#QBit, angle) or Ry(All, angle) **
-is a Y rotation
+is a **Y** rotation
 
       rr - Ry(All, 90)
 
 **Rz(#QBit, angle) or Rz(All, angle) **
-is a Z rotation
+is a **Z** rotation
 
 
       rr - Rz(0, 45)
