@@ -6,12 +6,12 @@ Most of the operators need the number of the involved QBit in the register (star
     import Vqs._
 
     val rr = QReg(3)
-    rr - H(0)
-    println(rr.render)
+    rr - H(1)
+    println(rr.render) // outputs the circuit's design to the console
     
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/ch.jpg)
 
-Applies H only on the first QBit. 
+Applies H only on the second QBit (#1). 
 
 The following instruction applies H on all QBits
 
