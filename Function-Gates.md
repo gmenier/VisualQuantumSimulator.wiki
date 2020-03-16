@@ -1,6 +1,20 @@
 Some gates or circuits are generated using a Scala algorithm. This is, for instance the case for the Quantum Fourier Algorithm which involves many different basic gates.
 
+    import Vqs._
+    val rr = QReg(4)
     rr - F("QFT",  QOperator.qft)
+    println(rr.render)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/qft1.jpg)
+
+You can expand the circuit : 
+
+    import Vqs._
+    val rr = QReg(4)
+    rr - F("QFT",  QOperator.qft, expand = true)
+    println(rr.render)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/qft2.jpg)
    
 The gate F is not really a standard Quantum Gate : it calls a function written in Scala. This function uses the current QReg as parameter and applies the operator (including other F) on it.
 
