@@ -82,12 +82,12 @@ Angle is degrees : if you want to use radians, it is possible to switch using th
       rr.setRadians()
 
 
-**Ry(#QBit, angle) or Ry(All, angle) **
+**Ry(#QBit, angle) or Ry(All, angle)**
 is a **Y** rotation
 
       rr - Ry(All, 90)
 
-**Rz(#QBit, angle) or Rz(All, angle) **
+**Rz(#QBit, angle) or Rz(All, angle)**
 is a **Z** rotation
 
 
