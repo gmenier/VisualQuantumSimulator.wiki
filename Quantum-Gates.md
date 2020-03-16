@@ -21,6 +21,8 @@ Or, you may write :
 
        rr - H(All)
 
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cha.jpg)
+
 **Inversion X(#QBit) or X() or X(All)**
 
       rr - X()
@@ -28,6 +30,8 @@ Or, you may write :
 **Y(#QBit) or Y() or Y(All)**
 
       rr - Y(2)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cy2.jpg)
 
 **Phase Z(#QBit) or Z() or Z(All)**
 
@@ -38,20 +42,22 @@ is a Phase (Z) of 90°
 
       rr - S()
 
-**mS(#QBit) or mS() or mS(All)**
+**s(#QBit) or s() or s(All)**
 is a Phase (Z) of -90°
 
-      rr - mS(All)
+      rr - s(All)
 
 **T(#QBit) or T() or T(All)**
 is a Phase (Z) of 45°
 
       rr - T(0)
 
-**mT(#QBit) or mT() or mT(All)**
+**t(#QBit) or t() or t(All)**
 is a Phase (Z) of -45°
 
-      rr - mT()
+      rr - t(2)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/ct2.jpg)
 
 **Rx(#QBit, angle) or Rx(All, angle) or Rx(angle = )**
 is a X rotation. 
