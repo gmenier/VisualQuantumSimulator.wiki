@@ -1,4 +1,4 @@
-Conditionnal Gates
+Conditional Gates
 
 The most common is the CNot : 
 
@@ -9,11 +9,11 @@ The most common is the CNot :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/cnot.jpg)
 
-You can express any conditionnal **op** with a **conditionnal QBit** using the scheme : 
+You can express any conditional **op** with a **conditional QBit** using the scheme : 
 
     import Vqs._
     val rr = QReg(3)
-    rr - C( op , #conditionnal QBit ) 
+    rr - C( op , #conditional QBit ) 
     println(rr.render)
 
 For instance : 
@@ -25,7 +25,7 @@ For instance :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/crx.jpg)
 
-For many conditionnal QBit, use CL (C with a List) : 
+For many conditional QBit, use CL (C with a List) : 
 
     import Vqs._
     val rr = QReg(3)
