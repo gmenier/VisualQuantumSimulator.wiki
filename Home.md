@@ -15,7 +15,3 @@ Based on a very limited set of classes (no hudge linear algebra libraries).
 
 For a more detailled overview, jump to 
 [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/Introduction)
-
-(Gildas Ménier - Université de Bretagne Sud)
-
-
