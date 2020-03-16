@@ -1,6 +1,6 @@
 * [Home](https://github.com/gmenier/VisualQuantumSimulator/wiki/Home)
   * [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/Introduction)
-  * [Basic Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Quantum-Gates)
+  * [Basic Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Basic-Gates)
   * [Conditionnal Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Conditionnal-Gates)
   * [Function Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Function-Gates)
   * [Config](https://github.com/gmenier/VisualQuantumSimulator/wiki/config)
