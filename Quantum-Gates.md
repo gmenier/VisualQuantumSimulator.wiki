@@ -27,6 +27,15 @@ Or, you may write :
 
       rr - X()
 
+Note that you can also write : 
+
+    import Vqs._
+    val rr = QReg(3)
+    rr - Not(0)
+    println(rr.render)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/x0.jpg)
+
 **Y(#QBit) or Y() or Y(All)**
 
       rr - Y(2)
