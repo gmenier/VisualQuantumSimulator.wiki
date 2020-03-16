@@ -8,7 +8,7 @@ The dependencies are kept minimal : no hudge linear algebra libraries are needed
 
 Let's see one simple example : 
 
-      import QReg._
+      import Vqs._
 
       val rr = QReg(3)
 
