@@ -1,13 +1,14 @@
 The following basis gates (one QBits) are provided (see the QOperator class).
-Most of the operators need the number of the involved QBit in the register (starting with 0). The symbol All means 'all Qbits' - you can omit it.
+Most of the operators need the number of the involved QBit in the register (starting with 0). The symbol _All_ means 'all Qbits' - you can omit it most of the time.
 
 **Hadamard H(#QBit) or H() or H(All)**
 
-      import QReg._
+    import Vqs._
 
-      val rr = QReg(3)
-
-      rr - H(0)
+    val rr = QReg(3)
+    rr - H(0)
+    println(rr.render)
+    
 
 Applies H only on the first QBit. 
 
