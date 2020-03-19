@@ -23,7 +23,7 @@ Or, you may write :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/cha.jpg)
 
-**Inversion X(#QBit) or X() or X(All)**
+**Not or X(#QBit) or X() or X(All)**
 
       rr - X(0)
 
@@ -36,13 +36,13 @@ Note that you can also use **Not** instead of **X**:
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/x0.jpg)
 
-**Y(#QBit) or Y() or Y(All)**
+**Bit and Phase Flip : Y(#QBit) or Y() or Y(All)**
 
       rr - Y(2)
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/cy2.jpg)
 
-**Phase Z(#QBit) or Z() or Z(All)**
+**Phase Flip : Z(#QBit) or Z() or Z(All)**
 
       rr - Z(3)
 
