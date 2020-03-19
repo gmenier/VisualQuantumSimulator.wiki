@@ -4,7 +4,7 @@ It is designed as a light set of classes in Scala (with a DSL) to provide a way 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
-The dependencies are kept minimal : no hudge linear algebra libraries are needed (It only uses pdfbox to provide a pdf output of the trace - so you can study your design quietly with a pen and a coffee).
+The dependencies are kept minimal : no huge linear algebra libraries are needed (It only uses pdfbox to provide a pdf output of the trace - so you can study your design quietly with a pen and a coffee).
 
 Let's see one simple example : 
 
