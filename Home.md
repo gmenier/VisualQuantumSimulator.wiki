@@ -11,7 +11,7 @@ You can add your own gates or processes.
 
 Exports the full traces as pdf documents (uses pdfbox)
 
-Based on a very limited set of classes (no hudge linear algebra libraries).
+Based on a very limited set of classes (no huge linear algebra libraries).
 
 For a more detailled overview, jump to 
 [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/Introduction)
