@@ -1,6 +1,4 @@
-Conditional Gates
-
-The most common is the CNot : 
+The most common conditional gate is the CNot : 
 
     import Vqs._
     val rr = QReg(3)
