@@ -76,13 +76,13 @@ The angles are displayed in degrees (but you can change that). The Quantum gate 
 
 After a **<**, no gate is possible anymore, thus cutting the wire for this QBit (as seen in the output)
 
-The simulator generates a trace in the console, but also a trace in an 'images' directory. For each step, a picture of the states is provided as a jpg : 
+The simulator generates a trace in the console, but also a trace in an 'vqsimages' directory. For each step, a picture of the states is provided as a jpg : 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/s1.jpg)
 
 Each value of the Quantum register is depicted as a circle. Here, for a quantum register of 3 QBits, you may find one of 8 values. 
 
-The inner blue circle has a surface proportionnal to the probability. In the previous picture, only the value 0 is possible. 
+The inner blue circle has a surface proportional to the probability. In the previous picture, only the value 0 is possible. 
 
 You may wonder what the red and green outer circles mean : each circle stands for the bit driven by the related QBit. The inner circle is driven by QBit #0, then the middle circle is for the QBit #1 and the most outer circle is for the #2. 
 
