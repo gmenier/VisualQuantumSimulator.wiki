@@ -37,9 +37,41 @@ The number 4 is for the graphical output. You'll get 4 lines of circle states in
 
 By default, a trace with a console output will occur at each gate application. Each output is tagged with a trace step (as a number).
 
-A picture will be created for each new register's state in the vpsimages/ directory. The picture will be tagged with the same trace step number.
+A picture will be created for each new register's state in the **vpsimages/** directory. The picture will be tagged with the same trace step number.
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/s7.jpg)
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/im4.jpg)
+
+The state is drawn for each value as follows : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/value.jpg)
+
+Each line is for a value (under the column 'V')/
+
+First in blue :
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/proba.jpg)
+
+The probability of a value for the register (if a measurement occurs)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/phase.jpg)
+
+In yellow, the phase of value.
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/val.jpg)
+
+Then the value (under 'V') and the binary value : note that the color of the bit is the color for the QBit : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/colors.jpg)
+
+then the state is written as a complex and with Euler notation.
+
+## drawOnlyPossible() and drawAll()
+
+When the register has many values with a null probability, you can filter the null values or not. 
+
+    rr.drawOnlyPossible()
 
 
 ## pdf
