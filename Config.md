@@ -45,6 +45,8 @@ A drawing picture will be created for each new register's state in the vpsimages
 
 This method triggers the output of a report (see end()) as a pdf named 'teleport.pdf' and a inner label "Teleportation".
 
+![](http://gildas.mezzotint.fr/export/wiki_qsim/pdf.jpg)
+
 Note that you HAVE to end the use of your register with the method end() to have this file created.
 
 ## init( starting value for the register )
