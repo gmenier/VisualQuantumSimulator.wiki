@@ -77,7 +77,7 @@ is a Phase (**Z**) of **-90°**
 ## **T(#QBit) or T() or T(All)**
 is a Phase (**Z**) of **45°**
 
-      rr - T(0)
+      rr - T(3)
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/t.jpg)
 
@@ -86,7 +86,7 @@ is a Phase (**Z**) of **-45°**
 
       rr - mT(2)
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/ct2.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/mt.jpg)
 
 ## **Rx(#QBit, angle) or Rx(All, angle) or Rx(angle = )**
 is a **X** rotation. 
