@@ -1,1 +1,9 @@
-in construction
+## <(#Qbit) or <() or <(All)
+
+The measurement is performed along the bloch Sphere's Z axis.
+
+    import Vqs._
+    val rr = QReg(4)
+    rr - H() - <()
+    println(rr.render)
+
