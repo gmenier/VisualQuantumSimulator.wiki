@@ -105,7 +105,7 @@ Angle is degrees : if you want to use radians, it is possible to switch using th
 ## **Ry(#QBit, angle) or Ry(All, angle)**
 is a **Y** rotation
 
-      rr - Ry(All, 90)
+      rr - Ry(0, 90)
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/ry.jpg)
 
