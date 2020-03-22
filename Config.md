@@ -37,7 +37,10 @@ The number 4 is for the graphical output. You'll get 4 lines of circle states in
 
 By default, a trace with a console output will occur at each gate application. Each output is tagged with a trace step (as a number).
 
-A drawing picture will be created for each new register's state in the vpsimages/ directory. The picture will be tagged with the same trace step number.
+A picture will be created for each new register's state in the vpsimages/ directory. The picture will be tagged with the same trace step number.
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/im4.jpg)
+
 
 ## pdf
 
