@@ -44,27 +44,47 @@ Note that you can also use **Not** instead of **X**:
 
 ## **Phase Flip : Z(#QBit) or Z() or Z(All)**
 
-      rr - Z(3)
+    import Vqs._
+    val rr = QReg(4)
+    rr - Z(0) - Z(2)
+    println(rr.render)
+
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/z02.jpg)
 
 ## **S(#QBit) or S() or S(All)**
 is a Phase (**Z**) of **90°**
 
-      rr - S()
+    import Vqs._
+    val rr = QReg(4)
+    rr - S(3)
+    println(rr.render)
 
-## **s(#QBit) or s() or s(All)**
+![](http://gildas.mezzotint.fr/export/wiki_qsim/s.jpg)
+
+## **mS(#QBit) or mS() or mS(All)**
 is a Phase (**Z**) of **-90°**
 
-      rr - s(All)
+ 
+    import Vqs._
+    val rr = QReg(4)
+    rr - mS(3)
+    println(rr.render)
+
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/ms.jpg)
 
 ## **T(#QBit) or T() or T(All)**
 is a Phase (**Z**) of **45°**
 
       rr - T(0)
 
-## **t(#QBit) or t() or t(All)**
+![](http://gildas.mezzotint.fr/export/wiki_qsim/t.jpg)
+
+## **mT(#QBit) or mT() or mT(All)**
 is a Phase (**Z**) of **-45°**
 
-      rr - t(2)
+      rr - mT(2)
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/ct2.jpg)
 
@@ -87,11 +107,15 @@ is a **Y** rotation
 
       rr - Ry(All, 90)
 
+![](http://gildas.mezzotint.fr/export/wiki_qsim/ry.jpg)
+
 ## **Rz(#QBit, angle) or Rz(All, angle)**
 is a **Z** rotation
 
 
       rr - Rz(0, 45)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/rz.jpg)
 
 
 
