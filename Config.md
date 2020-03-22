@@ -40,7 +40,8 @@ By default, a trace with a console output will occur at each gate application. E
 A drawing picture will be created for each new register's state in the vpsimages/ directory. The picture will be tagged with the same trace step number.
 
 ## pdf
-rr.pdf("teleport.pdf", "Teleportation")
+
+    rr.pdf("teleport.pdf", "Teleportation")
 
 This method triggers the output of a report (see end()) as a pdf named 'teleport.pdf' and a inner label "Teleportation".
 
