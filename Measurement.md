@@ -7,3 +7,5 @@ The measurement is performed along the bloch Sphere's Z axis.
     rr - H() - <()
     println(rr.render)
 
+![](http://gildas.mezzotint.fr/export/wiki_qsim/meas.jpg)
+
