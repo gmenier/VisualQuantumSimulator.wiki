@@ -1,20 +1,81 @@
-Some settings can be changed :
+## Overview
 
-let rr be a Quantum register defined by (for instance)
+    import Vqs._
+    val rr = QReg(4)
+    // trace(), pdf(), setRadians ...
+    rr.init(12)
 
-  val rr = QReg(10) 
+    // circuit
+    rr - H()
+    rr - <()
+
+    println(rr.render)
+    rr.end()
+
+
+## Construction : QReg( how many QBits ) 
+
+Let rr be a Quantum register defined by (for instance)
+
+
+    val rr = QReg(10)
+   
+
+## setRadians / setDegrees
 
 By default, the angles are degrees, but you can change that, using : 
 
-  rr.setRadians() 
-  rr.setDegrees()
+    rr.setRadians()
+    rr.setDegrees()
 
+## trace( how many lines in the circle drawings )
 No Trace by default. To trigger an output each time a gate is performed : 
 
-  rr.trace(4) 
+    rr.trace(4) 
   
 The number 4 is for the graphical output. You'll get 4 lines of circle states in each picture.
 
+By default, a trace with a console output will occur at each gate application. Each output is tagged with a trace step (as a number).
+
+A drawing picture will be created for each new register's state in the vpsimages/ directory. The picture will be tagged with the same trace step number.
+
+## pdf
+rr.pdf("teleport.pdf", "Teleportation")
+
+This method triggers the output of a report (see end()) as a pdf named 'teleport.pdf' and a inner label "Teleportation".
+
+Note that you HAVE to end the use of your register with the method end() to have this file created.
+
+## init( starting value for the register )
+
 The circuit begins with all QBits set to pure state 0 : 
 
+![](http://gildas.mezzotint.fr/export/wiki_qsim/start.jpg)
 
+but of course, you may change the QBits with X, or, if you want to provide a register value, you can use the init function (it is not a gate) : 
+
+    import Vqs._
+    val rr = QReg(4)
+    rr.init(12)
+   
+    println(rr.render)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/init.jpg)
+
+## end()
+
+A circuit should end with the method _**end **_
+
+    import Vqs._
+    val rr = QReg(4)
+    // trace(), pdf(), setRadians ...
+    rr.init(12)
+
+    // circuit
+    rr - H()
+    rr - <()
+
+    println(rr.render)
+    rr.end()
+
+This ends the quantum circuit, closes the trace files and if requested, writes the pdf report.
