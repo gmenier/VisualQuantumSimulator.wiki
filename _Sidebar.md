@@ -3,7 +3,7 @@
   * [Basic Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Basic-Gates)
   * [Conditional Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Conditional-Gates)
   * [Function Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Function-Gates)
-  * [Swap Gate](https://github.com/gmenier/VisualQuantumSimulator/wiki/swap)
+  * [Swap Gate](https://github.com/gmenier/VisualQuantumSimulator/wiki/Swap-Gate)
   * [Measurement](https://github.com/gmenier/VisualQuantumSimulator/wiki/Measurement)
   * [Config](https://github.com/gmenier/VisualQuantumSimulator/wiki/config)
   * [Output](https://github.com/gmenier/VisualQuantumSimulator/wiki/output)
