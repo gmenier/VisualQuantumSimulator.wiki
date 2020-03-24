@@ -5,7 +5,7 @@
 
 It provides many trace views to help you get a graphical glimpse of internal processes involves in quantum computations.
 
-Easy to use thanks to a Scala DSL.
+Easy to use thanks to a Scala DSL 
 
 You can add your own gates or processes.
 
