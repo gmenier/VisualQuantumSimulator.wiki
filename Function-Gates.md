@@ -4,6 +4,7 @@ Some gates or circuits are generated using a Scala algorithm. This is, for insta
     val rr = QReg(4)
     rr - F("QFT",  QOperator.qft)
     println(rr.render)
+    rr.end()
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft1.jpg)
 
@@ -13,6 +14,7 @@ You can expand the circuit :
     val rr = QReg(4)
     rr - F("QFT",  QOperator.qft, expand = true)
     println(rr.render)
+    rr.end()
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft2.jpg)
    
