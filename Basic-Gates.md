@@ -8,6 +8,8 @@ Most of the operators need the number of the involved QBit in the register (star
     val rr = QReg(3)
     rr - H(1)
     println(rr.render) // outputs the circuit's design to the console
+    rr.end()
+
     
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/ch.jpg)
 
@@ -33,6 +35,7 @@ Note that you can also use **Not** instead of **X**:
     val rr = QReg(3)
     rr - Not(0)
     println(rr.render)
+    rr.end()
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/x0.jpg)
 
@@ -48,7 +51,7 @@ Note that you can also use **Not** instead of **X**:
     val rr = QReg(4)
     rr - Z(0) - Z(2)
     println(rr.render)
-
+    rr.end()
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/z02.jpg)
 
@@ -59,6 +62,7 @@ is a Phase (**Z**) of **90°**
     val rr = QReg(4)
     rr - S(3)
     println(rr.render)
+    rr.end()
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/s.jpg)
 
@@ -70,6 +74,7 @@ is a Phase (**Z**) of **-90°**
     val rr = QReg(4)
     rr - mS(3)
     println(rr.render)
+    rr.end()
 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/ms.jpg)
