@@ -19,7 +19,10 @@ Let rr be a Quantum register defined by (for instance)
 
 
     val rr = QReg(10)
-   
+
+## Initialization : init( value of the register )
+
+    rr.init(3)
 
 ## setRadians / setDegrees
 
@@ -97,6 +100,8 @@ but of course, you may change the QBits with X, or, if you want to provide a reg
     rr.init(12)
    
     println(rr.render)
+
+    rr.end()
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/init.jpg)
 
