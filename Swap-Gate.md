@@ -13,7 +13,7 @@ Exchanges two QBits
     println(rr.render)
     rr.end()
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/ch.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/swap.jpg)
 
 
 
