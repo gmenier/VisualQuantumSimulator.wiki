@@ -1,12 +1,10 @@
 * [Home](https://github.com/gmenier/VisualQuantumSimulator/wiki/Home)
   * [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/Introduction)
-  * [Basic Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Basic-Gates)
-  * [Conditional Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Conditional-Gates)
-  * [Function Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Function-Gates)
-  * [Swap Gate](https://github.com/gmenier/VisualQuantumSimulator/wiki/Swap-Gate)
+  * Gates
+    * [Basic Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Basic-Gates)
+    * [Conditional Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Conditional-Gates)
+    * [Function Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Function-Gates)
+    * [Swap Gate](https://github.com/gmenier/VisualQuantumSimulator/wiki/Swap-Gate)
   * [Measurement](https://github.com/gmenier/VisualQuantumSimulator/wiki/Measurement)
   * [Config](https://github.com/gmenier/VisualQuantumSimulator/wiki/config)
-  * [Output](https://github.com/gmenier/VisualQuantumSimulator/wiki/output)
-  * [Tutorial](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
-    * [Tutorial mode](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
-  * [Roadmap](https://github.com/gmenier/VisualQuantumSimulator/wiki/)
+  * Outputs
