@@ -20,9 +20,39 @@ Let rr be a Quantum register defined by (for instance)
 
     val rr = QReg(10)
 
-## Initialization : init( value of the register )
 
-    rr.init(3)
+## init( starting value for the register )
+
+The circuit begins with all QBits set to pure state 0 : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/start.jpg)
+
+You may change the QBits with X, or, if you want to provide a register value, you can use the init function (it is not a gate) : 
+
+    import Vqs._
+    val rr = QReg(4)
+    rr.init(12)
+   
+    println(rr.render)
+
+    rr.end()
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/init.jpg)
+
+## readQbit(#Qbit)
+
+After a measurement, you can read the value (0 or 1) of a QBit using the function readQbii.
+
+    var res = rr.readQbit(2)
+
+Note that you HAVE to perform a rr - <(2) before being able to read the pure state of a QBit.
+
+## readQbit
+
+After a full measure rr - <() you can get the value of the register with 
+
+    var res = rr.readQbit
+
 
 ## setRadians / setDegrees
 
@@ -76,6 +106,13 @@ When the register has many values with a null probability, you can filter the nu
 
     rr.drawOnlyPossible()
 
+## drawPhaseNormalization()
+
+By default, the drawings imply a phase normalization : the first state with a non-zero probability is taken as the zero phase and the following states phase have an offset. This doesn't change the outcome probability.
+
+If you do not want this graphical normalization, use the following function : 
+
+## drawNOPhaseNormalization()
 
 ## pdf
 
@@ -86,24 +123,6 @@ This method triggers the output of a report (see end()) as a pdf named 'teleport
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/pdf.jpg)
 
 Note that you HAVE to end the use of your register with the method end() to have this file created.
-
-## init( starting value for the register )
-
-The circuit begins with all QBits set to pure state 0 : 
-
-![](http://gildas.mezzotint.fr/export/wiki_qsim/start.jpg)
-
-but of course, you may change the QBits with X, or, if you want to provide a register value, you can use the init function (it is not a gate) : 
-
-    import Vqs._
-    val rr = QReg(4)
-    rr.init(12)
-   
-    println(rr.render)
-
-    rr.end()
-
-![](http://gildas.mezzotint.fr/export/wiki_qsim/init.jpg)
 
 ## end()
 
