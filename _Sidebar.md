@@ -6,5 +6,5 @@
     * [Swap Gate](https://github.com/gmenier/VisualQuantumSimulator/wiki/Swap-Gate)
     * [Function Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Function-Gates)
   * [Measurement](https://github.com/gmenier/VisualQuantumSimulator/wiki/Measurement)
-  * [Config](https://github.com/gmenier/VisualQuantumSimulator/wiki/config)
+  * [Configuration](https://github.com/gmenier/VisualQuantumSimulator/wiki/config)
   * Outputs
