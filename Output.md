@@ -1,1 +1,28 @@
-dd
+Vqs offers many ways to display the state of the register.
+
+## Circle State
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft.jpg)
+
+is the final state of the register for the following code : 
+
+      val rr: QReg = QReg(4)
+      rr.init(1)
+      rr - F("QFT",  QOperator.qft, "qft", skipTrace = true)
+      rr.drawCircleImage("qft")
+      rr.end()
+
+**rr.drawCircleImage** outputs a qft.png image in the vqsimages directory.
+
+The QFT offsets each value's phase. The distance to the center is the probability of a value. 
+
+rr.drawCircleImage("qft", zoom = 4) zooms 4x the values positions : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft4.jpg)
+
+much better.
+
+rr.drawCircleImage("qft", zoom = 14) shows the value's phase (and same distance to the center - same probabilities)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft14.jpg)
+
