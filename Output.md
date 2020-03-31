@@ -2,7 +2,7 @@ Vqs offers many ways to display the state of the register.
 
 ## Circle State
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft_.jpg)
 
 is the final state of the register for the following code : 
 
@@ -20,13 +20,13 @@ Top Left 'phase norm' is the normalizing state for the phases.
 
 **rr.drawCircleImage("qft", zoom = 4)** zooms 4x the values positions : 
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft4.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft4_.jpg)
 
 much better.
 
 **rr.drawCircleImage("qft", zoom = 14)** shows the value's phases (and same distance to the center - same probabilities)
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft14.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft14_.jpg)
 
 You may display a title in the picture with the 'text' attribute : 
 
