@@ -7,4 +7,4 @@
     * [Function Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Function-Gates)
   * [Measurement](https://github.com/gmenier/VisualQuantumSimulator/wiki/Measurement)
   * [Configuration](https://github.com/gmenier/VisualQuantumSimulator/wiki/config)
-  * Outputs
+  * [Outputs](https://github.com/gmenier/VisualQuantumSimulator/wiki/output)
