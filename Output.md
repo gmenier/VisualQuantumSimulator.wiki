@@ -16,6 +16,8 @@ is the final state of the register for the following code :
 
 The QFT offsets each value's phase. The distance to the center is the probability of a value. 
 
+Top Left 'phase norm' is the normalizing state for the phases.
+
 **rr.drawCircleImage("qft", zoom = 4)** zooms 4x the values positions : 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft4.jpg)
@@ -25,6 +27,10 @@ much better.
 **rr.drawCircleImage("qft", zoom = 14)** shows the value's phases (and same distance to the center - same probabilities)
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft14.jpg)
+
+You may display a title in the picture with the 'text' attribute : 
+
+**rr.drawCircleImage("qft", zoom = 14, text = "my title")**
 
 ## Quantum text Schematics
 
