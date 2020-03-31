@@ -2,7 +2,7 @@ Vqs offers many ways to display the state of the register.
 
 ## Circle State
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft_.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft.jpg)
 
 is the final state of the register for the following code : 
 
