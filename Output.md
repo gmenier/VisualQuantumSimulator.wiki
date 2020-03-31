@@ -44,4 +44,14 @@ You may display a title in the picture with the 'text' attribute :
       println(rr.render)
       rr.end()
 
+You can also have a version without ANSI code and with an ASCII set of characters : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/renderwhitout.jpg)
+
+      val rr: QReg = QReg(4)
+      rr.init(1)
+      rr - F("QFT",  QOperator.qft, "qft", expand = true, skipTrace = true) // note 'expand=true'
+      println(rr.renderWithoutAnsi)
+      rr.end()
+
 
