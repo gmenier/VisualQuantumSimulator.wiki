@@ -120,7 +120,7 @@ See the next pages for further documentation.
 
 If you want to dive in, you may have a look at the source code of the class QStudy : this is a collection of simple quantum algorithms.
 
-See 'outputs' to see the different visuals available.
+See 'outputs' for the different visuals available.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft14_.jpg)
 
