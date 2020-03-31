@@ -1,7 +1,5 @@
 VQS (Visual Quantum Simulator) is an universal _lightweight_ Schrödinger full state Quantum Simulator.
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft14_.jpg)
-
 It is designed as a light set of classes in Scala (with a DSL) to provide a way to experiment and learn about Quantum Computing.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
@@ -121,6 +119,10 @@ So the main idea of this library is to provide a simple way to experiment and le
 See the next pages for further documentation.
 
 If you want to dive in, you may have a look at the source code of the class QStudy : this is a collection of simple quantum algorithms.
+
+See 'outputs' to see the different visuals available.
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft14_.jpg)
 
 
 
