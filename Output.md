@@ -16,13 +16,26 @@ is the final state of the register for the following code :
 
 The QFT offsets each value's phase. The distance to the center is the probability of a value. 
 
-rr.drawCircleImage("qft", zoom = 4) zooms 4x the values positions : 
+**rr.drawCircleImage("qft", zoom = 4)** zooms 4x the values positions : 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft4.jpg)
 
 much better.
 
-rr.drawCircleImage("qft", zoom = 14) shows the value's phase (and same distance to the center - same probabilities)
+**rr.drawCircleImage("qft", zoom = 14)** shows the value's phases (and same distance to the center - same probabilities)
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/cqft14.jpg)
+
+## Quantum text Schematics
+
+**rr.render** outputs an ascii text with ANSI colors :
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/render.jpg)
+
+      val rr: QReg = QReg(4)
+      rr.init(1)
+      rr - F("QFT",  QOperator.qft, "qft", expand = true, skipTrace = true) // note 'expand=true'
+      println(rr.render)
+      rr.end()
+
 
