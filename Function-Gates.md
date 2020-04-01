@@ -47,7 +47,7 @@ You can use this definition in your design, with a **Function Gate** :
 This generates the following quantum circuit : 
 
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/qft__.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
 So, in
 
@@ -58,7 +58,7 @@ the second argument is the function to call (as Scala is a functionnal language)
 the third argument is a comment to display (again, see the output of the circuit above).
 If you want to draw the inner circuit, the last argument should be true : 
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/qft__.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
 With no last arguments (or false), the function will unfold : 
 
