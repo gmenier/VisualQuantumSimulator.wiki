@@ -107,5 +107,5 @@ with the console's output :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/out2.jpg)
 
-Obviously the phases have changed, as well as the probabilities.
+Obviously the phases have changed, as well as the probabilities. The probability is the inner blue circle. The square is sometimes easier to see : it is the outer blue circle.
 
