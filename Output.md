@@ -132,5 +132,5 @@ and for the console :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/out22_.jpg)
 
-See how this representation related to the values drawn as circles.
+See how this representation relates to the values drawn as circles.
 
