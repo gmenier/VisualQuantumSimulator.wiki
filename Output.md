@@ -92,5 +92,17 @@ Initializes the register (writing the value 1 in it). So it changes the complex 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/trace1.jpg)
 
-This time, the right circle is filled with blue and the value 0 is not possible anymore. Notice the underligned values. In this example, we only have one QBit (2 values) but in a Qregister with more values, the lines show which value's state has changed.
+This time, the right circle is filled with blue and the value 0 is not possible anymore. Notice the underligned values. In this example, we only have one QBit (2 values) but in a QRegister with more values, the lines show which values state has changed.
 You may notice that the circle are still red and green but with more intensity : this means that the instruction involves the first QBit. We'll see that you can track which QBit is involved keeping track of the color of the increasing circles.
+
+This is the console output : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/out1.jpg)
+
+Now a rr - H() is performed : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/trace2.jpg)
+
+with the console's output : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/out2.jpg)
