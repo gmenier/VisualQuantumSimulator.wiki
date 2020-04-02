@@ -54,4 +54,32 @@ You can also have a version without ANSI code and with an ASCII set of character
       println(rr.renderWithoutAnsi)
       rr.end()
 
+## Trace output
 
+The trace mod outputs pictures in the vqsimages directory as well as step by step schematics.
+
+    val rr: QReg = QReg(1)
+    rr.trace(1)
+
+    rr.init(1)
+
+    rr - H()
+
+    rr.end()
+
+outputs the following pictures in vqsimages : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/trace0.jpg)
+
+rr.trace(1) triggers the start of the trace. '1' means the states will be drawn on one line.
+The first image (trace_0.png) is the QRegister right at the start.
+
+Since we only have one QBit (see QReg(1)), only 2 values are possible 0 and 1.
+The red ring shows that for the value 0, the expected value of the QBit is 0. For the value 1, the green circle stands for a 1.
+The value 1 is not possible : thus the right circle is filled with black. The left circle (for the value 0) is certain, so it is filled with blue. The vertical line depicts the phase (which is 0 here). It may change and increase counterclock wise.
+
+The console outputs the state after the start : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/out0.jpg)
+
+The schematic drawing stops before the first instruction : each steps triggers a new output so you can have each step of state (for each step of circuit).
