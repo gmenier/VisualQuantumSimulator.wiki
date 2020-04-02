@@ -82,4 +82,15 @@ The console outputs the state after the start :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/out0.jpg)
 
-The schematic drawing stops before the first instruction : each steps triggers a new output so you can have each step of state (for each step of circuit).
+The schematic drawing stops before the first instruction (init) : each steps triggers a new output so you can have each step of state (for each step of circuit).
+
+So the following instruction : 
+
+    rr.init(1)
+
+Initializes the register (writing the value 1 in it). So it changes the complex models for the two values 0 and 1 : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/trace1.jpg)
+
+This time, the right circle is filled with blue and the value 0 is not possible anymore. Notice the underligned values. In this example, we only have one QBit (2 values) but in a Qregister with more values, the lines show which value's state has changed.
+You may notice that the circle are still red and green but with more intensity : this means that the instruction involves the first QBit. We'll see that you can track which QBit is involved keeping track of the color of the increasing circles.
