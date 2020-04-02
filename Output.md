@@ -109,3 +109,17 @@ with the console's output :
 
 Obviously the phases have changed, as well as the probabilities. The probability is the inner blue circle. The square is sometimes easier to see : it is the outer blue circle.
 
+Under Bin in the console, you can read the binary possible pure values. Note that the 0/1 has the same color than the QBit related (red in this picture). Then you have the complex value and the Euler value.
+
+Let's see the same algorithm with a 2 Qbit Register this time : 
+
+    val rr: QReg = QReg(2)
+    rr.trace(1)
+
+    rr.init(1)
+
+    rr - H()
+
+    rr.end()
+
+
