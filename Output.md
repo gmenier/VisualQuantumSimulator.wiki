@@ -106,3 +106,6 @@ Now a rr - H() is performed :
 with the console's output : 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/out2.jpg)
+
+Obviously the phases have changed, as well as the probabilities.
+
