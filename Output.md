@@ -126,7 +126,11 @@ The last image output :
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/trace22.jpg)
 
+Notice the binary representation using green and red circles (the inner circle is for QBit #0). Note the different phases values.
 
 and for the console : 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/out22_.jpg)
+
+See how this representation related to the values drawn as circles.
+
