@@ -75,7 +75,7 @@ rr.trace(1) triggers the start of the trace. '1' means the states will be drawn 
 The first image (trace_0.png) is the QRegister right at the start.
 
 Since we only have one QBit (see QReg(1)), only 2 values are possible 0 and 1.
-The red ring shows that for the value 0, the expected value of the QBit is 0. For the value 1, the green circle stands for a 1.
+The green ring shows that for the value 0, the expected value of the QBit is 0. For the value 1, the red circle stands for a 1.
 The value 1 is not possible : thus the right circle is filled with black. The left circle (for the value 0) is certain, so it is filled with blue. The vertical line depicts the phase (which is 0 here). It may change and increase counterclock wise.
 
 The console outputs the state after the start : 
