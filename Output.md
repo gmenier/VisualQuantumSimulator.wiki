@@ -122,4 +122,11 @@ Let's see the same algorithm with a 2 Qbit Register this time :
 
     rr.end()
 
+The last image output : 
 
+![](http://gildas.mezzotint.fr/export/wiki_qsim/trace22.jpg)
+
+
+and for the console : 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/out22_.jpg)
