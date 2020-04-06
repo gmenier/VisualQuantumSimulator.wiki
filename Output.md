@@ -166,7 +166,7 @@ With the H(0), only the first Qbit (the Qbit number 0) is involved : only its ci
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/cnt2.jpg)
 
-This last picture shows the effect of the CNOT and what Qbits are involved : C(Not(1), 0). A Not is applied on the QBit #1 conditionnal to the QBit #0. As you can see, the color of the (#1) QBit's middle circle (changed by the Not) is light color (remember the inner circle is for the first QBit (#0), the outer circle is for the Qbit #2. 
+This last picture shows the effect of the CNOT and which Qbits are involved : C(Not(1), 0). A Not is applied on the QBit #1 conditionnal to the QBit #0. As you can see, the color of the (#1) QBit's middle circle (changed by the Not) is light color (remember the inner circle is for the first QBit (#0), the outer circle is for the Qbit #2. 
 
 A small dot appears on the central circle showing that a conditionnal exists on this (#0) QBit. 
 
