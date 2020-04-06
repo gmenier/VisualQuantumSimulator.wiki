@@ -134,3 +134,42 @@ and for the console :
 
 See how this representation relates to the values drawn as circles.
 
+## CNot and C dot
+
+Some dots are used to pinpoint the QBits involved in a conditionnal : 
+
+    val rr: QReg = QReg(3)
+    rr.trace(2) // note that we'll have two lines this time
+
+    rr.init(1)
+
+    rr - H(0)
+
+    rr - C(Not(1), 0)
+
+    rr.end()
+
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cnt3.jpg)
+
+Let's see the trace : 
+
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cnt0.jpg)
+
+init(1) sets all the QBits to either 0 or 1, so all Qbits are involved : all the circles have light color 
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cnt1.jpg)
+
+
+With the H(0), only the first Qbit (the Qbit number 0) is involved : only its circle has a light color. But changing this Qbit changes all the states of the values (so all the values are underlined)
+
+![](http://gildas.mezzotint.fr/export/wiki_qsim/cnt2.jpg)
+
+This last picture shows the effect of the CNOT and what Qbits are involved : C(Not(1), 0). A Not is applied on the QBit #1 conditionnal to the QBit #0. As you can see, the color of the (#1) QBit's middle circle (changed by the Not) is light color (remember the inner circle is for the first QBit (#0), the outer circle is for the Qbit #2. 
+
+A small dot appears on the central circle showing that a conditionnal exists on this (#0) QBit. 
+
+The dot is white when the condition is ok : So the Not applies (on the #1 QBit) only on the values 1, 3, 5 and 7 (that is when the #QBit 0 is 1).
+
+
