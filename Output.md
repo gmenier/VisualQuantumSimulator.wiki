@@ -170,6 +170,6 @@ This last picture shows the effect of the CNOT and what Qbits are involved : C(N
 
 A small dot appears on the central circle showing that a conditionnal exists on this (#0) QBit. 
 
-The dot is white when the condition is ok : So the Not applies (on the #1 QBit) only on the values 1, 3, 5 and 7 (that is when the #QBit 0 is 1).
+The dot is white when the condition is ok : So the Not applies (on the #1 QBit) only on the values 1, 3, 5 and 7 (that is when the (#0) QBit is 1).
 
 
