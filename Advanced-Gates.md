@@ -18,8 +18,8 @@ Some of the most usefull functions have their own pseudo Quantum gates: this is 
 ## QFT(name="QFT", msg="", expand= false, skipTrace= true)
 
 ... performs a Quantum Fourier Transform of all of the QBits. You may change the default parameters shown above.
-**expand **is used to unfold the operator in the drawing.
-**skipTrace **let you decide if the inner sequence of gates takes part to the trace.
+**expand** is used to unfold the operator in the drawing.
+**skipTrace** let you decide if the inner sequence of gates takes part to the trace.
 
  
 
