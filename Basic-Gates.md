@@ -89,7 +89,7 @@ is a Phase (**Z**) of **45°**
 ## **mT(#QBit) or mT() or mT(All)**
 is a Phase (**Z**) of **-45°**
 
-      rr - mT(2)
+      rr - mT(3)
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/mt.jpg)
 
