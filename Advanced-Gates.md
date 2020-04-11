@@ -11,13 +11,15 @@ As seen before, this is the case of the simple Quantum Fourier Transform :
     println(rr.render)
     rr.end()
 
-Some of the most usefull functions have their own pseudo Quantum operator : this is the case of Quantum Fourier Transform : You can use the F(unction) gate as above, or use the following line : 
+Some of the most usefull functions have their own pseudo Quantum gates: this is the case of Quantum Fourier Transform : You can use the F(unction) gate as above, or use the following line : 
 
     rr - QFT()
 
-## Quantum Fourier Transform : QFT(name="QFT", msg="", expand= false, skipTrace= true)
+## QFT(name="QFT", msg="", expand= false, skipTrace= true)
 
-Performs a Quantum Fourier Transform of all of the QBits. You may change the default parameters shown above.
+... performs a Quantum Fourier Transform of all of the QBits. You may change the default parameters shown above.
+**expand **is used to unfold the operator in the drawing.
+**skipTrace **let you decide if the inner sequence of gates takes part to the trace.
 
  
 
