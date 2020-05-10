@@ -141,4 +141,4 @@ A circuit should end with the method _**end **_
     rr.end()
 
 This ends the quantum circuit, closes the trace files and if requested, writes the pdf report.
-**DO NOT** forget to end your program with **rr.end()**.
+**DO NOT** forget to end your program with **rr.end()** (something VERY bad could happen).
