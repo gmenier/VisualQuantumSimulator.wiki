@@ -4,6 +4,7 @@ Most of the operators need the number of the involved QBit in the register (star
 ## **Hadamard H(#QBit) or H() or H(All)**
 
     import Vqs._
+    import Vqs.operators._
 
     val rr = QReg(3)
     rr - H(1)
@@ -32,6 +33,8 @@ Or, you may write :
 Note that you can also use **Not** instead of **X**: 
 
     import Vqs._
+    import Vqs.operators._
+
     val rr = QReg(3)
     rr - Not(0)
     println(rr.render)
@@ -48,6 +51,8 @@ Note that you can also use **Not** instead of **X**:
 ## **Phase Flip : Z(#QBit) or Z() or Z(All)**
 
     import Vqs._
+    import Vqs.operators._
+
     val rr = QReg(4)
     rr - Z(0) - Z(2)
     println(rr.render)
@@ -59,6 +64,8 @@ Note that you can also use **Not** instead of **X**:
 is a Phase (**Z**) of **90°**
 
     import Vqs._
+    import Vqs.operators._
+
     val rr = QReg(4)
     rr - S(3)
     println(rr.render)
@@ -71,6 +78,8 @@ is a Phase (**Z**) of **-90°**
 
  
     import Vqs._
+    import Vqs.operators._
+
     val rr = QReg(4)
     rr - mS(3)
     println(rr.render)
