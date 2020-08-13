@@ -4,6 +4,7 @@ Exchanges two QBits
 
 
     import Vqs._
+    import Vqs.operators._
 
     val rr = QReg(2) // 2 Qbits
     rr.init(2) // inits to [0,1]
