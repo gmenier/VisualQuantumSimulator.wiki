@@ -1,6 +1,8 @@
 ## Overview
 
     import Vqs._
+    import Vqs.operators._
+
     val rr = QReg(4)
     // trace(), pdf(), setRadians ...
     rr.init(12)
@@ -30,6 +32,8 @@ The circuit begins with all QBits set to pure state 0 :
 You may change the QBits with X, or, if you want to provide a register value, you can use the init function (it is not a gate) : 
 
     import Vqs._
+    import Vqs.operators._
+
     val rr = QReg(4)
     rr.init(12)
    
@@ -129,6 +133,8 @@ Note that you HAVE to end the use of your register with the method end() to have
 A circuit should end with the method _**end **_
 
     import Vqs._
+    import Vqs.operators._
+
     val rr = QReg(4)
     // trace(), pdf(), setRadians ...
     rr.init(12)
