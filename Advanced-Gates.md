@@ -6,6 +6,8 @@ As seen before, this is the case of the simple Quantum Fourier Transform :
 
 
     import Vqs._
+    import Vqs.operators._
+
     val rr = QReg(4)
     rr - F("QFT",  QOperator.qft)
     println(rr.render)
