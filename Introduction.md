@@ -9,6 +9,7 @@ The dependencies are kept minimal : no huge linear algebra libraries are needed 
 Let's see one simple example : 
 
       import Vqs._
+      import Vqs.operators._ 
 
       val rr = QReg(3)
 
