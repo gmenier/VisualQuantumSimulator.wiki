@@ -1,6 +1,8 @@
 Some gates or circuits are generated using a Scala algorithm. This is, for instance the case for the Quantum Fourier Algorithm which involves many different basic gates.
 
     import Vqs._
+    import Vqs.operators._
+
     val rr = QReg(4)
     rr - F("QFT",  QOperator.qft)
     println(rr.render)
@@ -11,6 +13,8 @@ Some gates or circuits are generated using a Scala algorithm. This is, for insta
 You can expand the circuit : 
 
     import Vqs._
+    import Vqs.operators._
+
     val rr = QReg(4)
     rr - F("QFT",  QOperator.qft, expand = true)
     println(rr.render)
