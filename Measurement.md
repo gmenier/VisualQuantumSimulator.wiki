@@ -3,6 +3,7 @@
 The measurement is performed along the bloch Sphere's Z axis.
 
     import Vqs._
+    import Vqs.operators._
 
     val rr = QReg(4)
     rr - H() - <()
