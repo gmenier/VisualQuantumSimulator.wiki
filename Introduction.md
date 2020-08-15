@@ -4,21 +4,22 @@ Vqs provides a way to experiment and learn about Quantum Computing.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
-The dependencies are kept minimal : no huge linear algebra libraries are needed (It only uses pdfbox to provide a pdf output of the trace - so you can study your design quietly with a pen and a coffee).
+The dependencies are kept minimal : no huge linear algebra libraries are needed (It uses pdfbox to provide a pdf output of the trace - so you can print your design and study them at your own pace - a pen and a coffee is a plus, of course).
 
 Let's see one simple example : 
 
-      import Vqs._
-      import Vqs.operators._ 
+      import Vqs._            // Vqs lib
+      import Vqs.operators._  // the buildin operators
 
-      val rr = QReg(3)
+      val rr = QReg(3)        // a Register with 3 Qbits
 
-      rr.pdf("teleport.pdf"); rr.trace(2)
+      rr.pdf("teleport.pdf"); rr.trace(2) 
+         // trace mode with a pdf and 2 lignes for each  states
 
-      rr - H(1) - C(X(2), 1)
+      rr - H(1) - C(X(2), 1) // Hadamard on Qbit 1, CNot on Qbit2 control on Qbit1
       rr - H(0) - Rz(0, 45) - H(0)
       rr - C(X(1), 0) - H(0)
-      rr - <(0) - <(1)
+      rr - <(0) - <(1) // measure
 
       val alice = rr.readQbit(0)
       val ep = rr.readQbit(1)
@@ -26,9 +27,9 @@ Let's see one simple example :
       if (alice == 1) rr - Z(2)
 
       rr - H(2) - Rz(2, -45) - H(2)
-      rr - <(2)
+      rr - <(2) // measure
 
-      rr.end()
+      rr.end()  // end of simulation
 
 This is the well-know example of teleportation in Quantum computing.
 
