@@ -31,7 +31,7 @@ Let's see one simple example :
 
       rr.end()  // end of simulation
 
-This is the well-know example of teleportation in Quantum computing.
+This is the well-known example of teleportation in Quantum computing.
 
 This is the circuit generated automatically by VQS : 
 
