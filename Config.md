@@ -138,6 +138,7 @@ Note that you HAVE to end the use of your register with the method end() to have
 
 You may change some default settings that will be used when instances of QReg are created.
 
+
 `QReg.setDefaultRadians()`
 `QReg.setDefaultDegrees()`
 
