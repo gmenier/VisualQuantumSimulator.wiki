@@ -152,7 +152,7 @@ The following methods change the way the phases are drawn
 
 `QReg.setDefaultDrawPhaseClock()`
 
-Sometimes, some consoles do not display some semi graphical characters. You may have some lines full of ? for instance. You can change the settings so that VQS only uses ASCII characters (and avoids semi graphic characters).
+Sometimes, some consoles do not display some semi graphical characters. You may have some lines full of ? for instance. You can change the settings so that VQS only uses ASCII characters (and avoids semi graphical characters).
 
 `QReg.setDefaultUseASCII()`
 
