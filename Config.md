@@ -25,11 +25,11 @@ Let rr be a Quantum register defined by (for instance)
 
 ## init( starting value for the register )
 
-The circuit begins with all QBits set to pure state 0 : 
+The circuit begins with all QBits set to match state |0> : 
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/start.jpg)
 
-You may change the QBits with X, or, if you want to provide a register value, you can use the init function (it is not a gate) : 
+You may change the QBits with X, or, if you want to provide a register value, you can use the init function (it is NOT a quantum gate) : 
 
     import Vqs._
     import Vqs.operators._
@@ -49,7 +49,7 @@ After a measurement, you can read the value (0 or 1) of a QBit using the functio
 
     var res = rr.readQbit(2)
 
-Note that you HAVE to perform a rr - <(2) before being able to read the pure state of a QBit.
+Note that you HAVE to perform a rr - <(2) before being able to read the value of a QBit.
 
 ## readQbit
 
@@ -64,6 +64,8 @@ By default, the angles are degrees, but you can change that, using :
 
     rr.setRadians()
     rr.setDegrees()
+
+This is a change for the instance rr only. See below if you want to change the default values (with QReg's methods).
 
 ## trace( how many lines in the circle drawings )
 No Trace by default. To trigger an output each time a gate is performed : 
@@ -110,13 +112,17 @@ When the register has many values with a null probability, you can filter the nu
 
     rr.drawOnlyPossible()
 
+This is a change for the instance rr only. See below if you want to change the default values (with QReg's methods).
+
 ## drawPhaseNormalization()
 
-By default, the drawings imply a phase normalization : the first state with a non-zero probability is taken as the zero phase and the following states phase have an offset. This doesn't change the outcome probability.
+By default, the drawings imply a global phase normalization : the first state with a non-zero probability is taken as the zero phase and the following states phase have an offset. This doesn't change the outcome probability.
 
 If you do not want this graphical normalization, use the following function : 
 
 ## drawNOPhaseNormalization()
+
+This is a change for the instance rr only. See below if you want to change the default values (with QReg's methods).
 
 ## pdf
 
@@ -127,6 +133,26 @@ This method triggers the output of a report (see end()) as a pdf named 'teleport
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/pdf.jpg)
 
 Note that you HAVE to end the use of your register with the method end() to have this file created.
+
+## Change some default settings
+
+You may change some default settings that will be used when instances of QReg are created.
+
+QReg.setDefaultRadians()
+QReg.setDefaultDegrees()
+
+QReg.setDefaultDrawPhaseNormalization()
+QReg.setDefaultDrawNOPhaseNormalization()
+
+The following methods change the way the phase are drawn
+QReg.setDefaultDrawPhaseAntiClock()
+QReg.setDefaultDrawPhaseClock()
+
+Sometimes, some consoles do not display properly some characters. You may have some lines full of ? for instance. You can change the settings so that VQS only uses ASCII characters (and avoids semi graphic characters).
+
+QReg.setDefaultUseASCII()
+QReg.setDefaultUseNOASCII()
+
 
 ## end()
 
