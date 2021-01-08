@@ -134,7 +134,7 @@ This method triggers the output of a report (see end()) as a pdf named 'teleport
 
 Note that you HAVE to end the use of your register with the method end() to have this file created.
 
-## Change some default settings
+## Default settings
 
 You may change some default settings that will be used when instances of QReg are created.
 
