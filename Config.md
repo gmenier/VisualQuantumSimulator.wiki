@@ -138,20 +138,20 @@ Note that you HAVE to end the use of your register with the method end() to have
 
 You may change some default settings that will be used when instances of QReg are created.
 
-QReg.setDefaultRadians()
-QReg.setDefaultDegrees()
+`QReg.setDefaultRadians()`
+`QReg.setDefaultDegrees()`
 
-QReg.setDefaultDrawPhaseNormalization()
-QReg.setDefaultDrawNOPhaseNormalization()
+`QReg.setDefaultDrawPhaseNormalization()`
+`QReg.setDefaultDrawNOPhaseNormalization()`
 
 The following methods change the way the phase are drawn
-QReg.setDefaultDrawPhaseAntiClock()
-QReg.setDefaultDrawPhaseClock()
+`QReg.setDefaultDrawPhaseAntiClock()`
+`QReg.setDefaultDrawPhaseClock()`
 
 Sometimes, some consoles do not display properly some characters. You may have some lines full of ? for instance. You can change the settings so that VQS only uses ASCII characters (and avoids semi graphic characters).
 
-QReg.setDefaultUseASCII()
-QReg.setDefaultUseNOASCII()
+`QReg.setDefaultUseASCII()`
+`QReg.setDefaultUseNOASCII()`
 
 
 ## end()
