@@ -179,7 +179,7 @@ To reset the trace function, use :
 
 ## end()
 
-A circuit should end with the method _**end **_
+A circuit should end (guess ?) with the method _**end **_
 
     import Vqs._
     import Vqs.operators._
