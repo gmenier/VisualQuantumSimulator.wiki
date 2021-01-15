@@ -12,7 +12,7 @@ The measurement is performed along the bloch Sphere's Z axis.
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/meas.jpg)
 
-## rr.readMQbit(#Qbit)
+## rr.readMQbit(#Qbit) or rr.?(#Qbit)
 
 As soon as you have stated that you want to perform a measure using <, you may read the value using the rr.readMQbit(#Qbit) or its alias rr.?(#Qbit). Beware : if you haven't performed a measure by < first, this will trigger an error and will stop the simulator.
 
