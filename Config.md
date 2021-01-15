@@ -158,6 +158,22 @@ Sometimes, some consoles do not display some semi graphical characters. You may 
 
 `QReg.setDefaultUseNOASCII()` (by default)
 
+## trace function
+
+As each step is performed, you may want to process or output the register's state to disk for instance. You may provide a callback function that'll be called each step starting with the start (step 0) and ending with the step value -1.
+
+`rr.useTraceFunction( fct : (Int, QReg) => Unit)`
+
+the tracing system will provide the step number as idTrace:Int and this as thisRegister.
+For instance : 
+
+`rr.useTraceFunction(   (idTrace, thisRegister) => {
+       println(idTrace, thisRegister)
+    }
+)
+`
+
+`rr.resetTraceFunction()`
 
 ## end()
 
