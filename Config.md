@@ -140,15 +140,15 @@ You may change some default settings that will be used when instances of QReg ar
 
 `QReg.setDefaultRadians()`
 
-`QReg.setDefaultDegrees()`
+`QReg.setDefaultDegrees()` (by default)
 
-`QReg.setDefaultDrawPhaseNormalization()`
+`QReg.setDefaultDrawPhaseNormalization()` (by default)
 
 `QReg.setDefaultDrawNOPhaseNormalization()`
 
 The following methods change the way the phases are drawn
 
-`QReg.setDefaultDrawPhaseAntiClock()`
+`QReg.setDefaultDrawPhaseAntiClock()`(by default)
 
 `QReg.setDefaultDrawPhaseClock()`
 
@@ -156,7 +156,7 @@ Sometimes, some consoles do not display some semi graphical characters. You may 
 
 `QReg.setDefaultUseASCII()`
 
-`QReg.setDefaultUseNOASCII()`
+`QReg.setDefaultUseNOASCII()` (by default)
 
 
 ## end()
