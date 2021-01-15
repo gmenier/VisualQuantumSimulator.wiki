@@ -173,6 +173,8 @@ For instance :
 )
 `
 
+To reset the trace function, use : 
+
 `rr.resetTraceFunction()`
 
 ## end()
