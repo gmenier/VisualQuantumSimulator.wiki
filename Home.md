@@ -5,7 +5,7 @@
 
 VQS is an universal lightweight Schrödinger full state simulator. 
 
-It provides many trace views to help you get a graphical glimpse of internal processes involves in quantum computations.
+It provides many trace views to help you get a graphical glimpse of internal processes involved in quantum computations.
 
 Designed as a Scala DSL 
 
