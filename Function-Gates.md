@@ -1,4 +1,4 @@
-Some gates or circuits are generated using a Scala algorithm. This is, for instance the case for the Quantum Fourier Algorithm which involves many different basic gates.
+Some gates or circuits are generated using a classical building algorithm. This is, for instance the case for the Quantum Fourier Algorithm which involves many different basic gates.
 
     import Vqs._
     import Vqs.operators._
