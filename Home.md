@@ -1,7 +1,7 @@
 
 ## VQS : Visual Quantum Simulator
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
+![](http://gildas.mezzotint.fr/export/wiki_qsim/qftnk.jpg)
 
 VQS is an universal Schrödinger full state quantum simulator. 
 
