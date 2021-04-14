@@ -2,7 +2,7 @@
   * [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/Introduction)
   * Gates
     * [Basic Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Basic-Gates)
-    * [Conditional Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Conditional-Gates)
+    * [Conditional Gates (Toffoli, Fredkin..) ](https://github.com/gmenier/VisualQuantumSimulator/wiki/Conditional-Gates)
     * [Swap Gate](https://github.com/gmenier/VisualQuantumSimulator/wiki/Swap-Gate)
     * [Function Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Function-Gates)
     * [Advanced Gates](https://github.com/gmenier/VisualQuantumSimulator/wiki/Advanced-Gates)
