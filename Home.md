@@ -3,17 +3,18 @@
 
 ![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
 
-VQS is an universal lightweight Schrödinger full state simulator. 
+VQS is an universal Schrödinger full state quantum simulator. 
 
-It provides many trace views to help you get a graphical glimpse of internal processes involved in quantum computations.
+Features : 
+* many trace views to help you get a graphical glimpse of internal processes involved in quantum computations step by step.
 
-Designed as a Scala DSL 
+* Add your own gates or processes.
 
-You can add your own gates or processes.
+* Exports the full traces as pdf documents (uses pdfbox)
 
-Exports the full traces as pdf documents (uses pdfbox)
+* Based on a very limited set of classes (no huge linear algebra libraries)
 
-Based on a very limited set of classes (no huge linear algebra libraries).
+* Designed as a Scala DSL 
 
 For a more detailled overview, jump to 
 [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/Introduction)
