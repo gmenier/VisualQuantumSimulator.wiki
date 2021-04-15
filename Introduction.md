@@ -8,27 +8,49 @@ The DSL is designed to mimic as possible the wire used in the Quantum algorithms
 
 Let 'rr' be a Quantum register named, the character '-' (minus) is the timeline for the operators.
 
-So, for instance, 
+	val rr = QReg(4) // for a register of 4 Qbits
+
+For instance, 
 
 	rr - X()
 	
-applies X (same as Not) on all the Qbits of the register.
+applies the Pauli gate X (same as Not) on all the Qbits of the register.
 
 	rr - X(0)
 	
 applies X only on the QBit number (#) 0.
 
-You may chain the gate, adding operators left to right this way : 
+You may chain the quantum gates, adding operators left to right this way : 
 
-	rr - Y() - X(2) - X(1) - C( X(3), 0 ) 
+	rr - Y() - X(2) - X(1) - C(X(3),0) 
 	
-C( X(3), 0 ) is a CNot inverting the Qbit #3 with the QBit #0 as controler.
+C(X(3),0) is a CNot inverting the Qbit #3 with the QBit #0 as controler.
 
 For instance, the Swap operator performed on a register of 2 Qbit is expressed by : 
 
 	rr - C(X(0),1) - C(X(1),0) - C(X(0),1)
+	
+	
+If you want to try this, create a main.scala file with : 
 
-Let's see one simple example : 
+		object main {
+		def main(args: Array[String]): Unit = {
+		
+			import Vqs._
+			import Vqs.operators._
+        
+			val rr = QReg(2)
+			rr - C(X(0),1) - C(X(1),0) - C(X(0),1)
+			println(rr.render)
+			rr.end()
+		
+		}}
+		
+You'll get the following output : 
+
+[[images/im1.jpg]]
+
+Let's try something more elaborate (the classical state teleportation) : 
 
         import Vqs._
         import Vqs.complex.QComplex
