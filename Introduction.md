@@ -2,7 +2,7 @@ VQS (Visual Quantum Simulator) is an universal Schrödinger full state Quantum S
 
 [[images/im_qft.jpg]]
 
-The dependencies are kept minimal : no huge linear algebra libraries are needed (It uses pdfbox to provide a pdf output of the trace - so you can print your design and study them at your own pace - a pen and a coffee is a plus, of course).
+Dependencies are minimal: no huge linear algebra library is needed (it uses pdfbox to provide pdf output of the trace - so you can print your design and study it at your own pace - a pen&coffee is a great option).
 
 Let's see one simple example : 
 
