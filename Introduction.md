@@ -19,8 +19,8 @@ Let's see one simple example :
       rr - C(X(1), 0) - H(0)
       rr - <(0) - <(1) // measure
 
-      val alice = rr.readQbit(0)
-      val ep = rr.readQbit(1)
+      val alice = rr.?(0)
+      val ep = rr.?(1)
       if (ep == 1) rr - X(2)
       if (alice == 1) rr - Z(2)
 
