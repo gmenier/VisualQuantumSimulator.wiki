@@ -10,9 +10,9 @@ Features :
 
 * Add your own gates or processes.
 
-* Exports the full traces as pdf documents (uses pdfbox)
+* Exports the full traces as pdf documents (uses pdfbox).
 
-* Based on a very limited set of classes (no huge linear algebra libraries)
+* Based on a very limited set of classes (no huge linear algebra libraries).
 
 * Designed as a Scala DSL 
 
