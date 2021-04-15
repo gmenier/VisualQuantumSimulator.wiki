@@ -132,7 +132,7 @@ ASCII display :
 
 	QReg.setDefaultUseASCII()
 	
-Vqs can be used as any Scala or Java librairy, but it as been specificaly design to ease the developpement using the Intellij IDEA IDE : 
+Vqs can be used as any Scala or Java librairy, but it as been specificaly designed to ease the developpement using the Intellij IDEA IDE : 
 
 [[images/im_idea.jpg]]
 	
