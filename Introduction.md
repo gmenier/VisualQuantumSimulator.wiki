@@ -1,6 +1,6 @@
 VQS (Visual Quantum Simulator) is an universal Schrödinger full state Quantum Simulator, designed as a DSL.
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/qftnk.jpg)
+[[images/im_qft.jpg]]
 
 The dependencies are kept minimal : no huge linear algebra libraries are needed (It uses pdfbox to provide a pdf output of the trace - so you can print your design and study them at your own pace - a pen and a coffee is a plus, of course).
 
