@@ -113,7 +113,7 @@ As such, this programs only displays :
 
 You may trace it, adding : 
 
-      rr.trace(2)
+      rr.trace(2) // 2 is the number of lines for the circle display (see below)
 
 This is some screenshots of the trace you'll get : 
 
