@@ -166,7 +166,7 @@ It provides the classical Gates (Not, X, Y, Z, Rotx, ... Toffoli, Friedkin...).
 
 VQS provides a functionnal gate constructs to expand the set of quantum operations inside the DSL.
 
-The Quantum Algorithms use ANSI color encoding by default, but you can switch to ASCII (not all console provide Full ANSI) : 
+The Quantum Algorithms use ANSI color encoding by default, but you can switch to ASCII (not all consoles provide Full ANSI) : 
 
 Default display : 
 
@@ -178,12 +178,12 @@ ASCII display :
 
 	QReg.setDefaultUseASCII()
 	
-Vqs can be used as any Scala or Java librairy, but it as been specificaly designed to ease the developpement using the Intellij IDEA IDE : 
+Vqs can be used as any Scala or Java library, but it as been specificaly designed to ease the developpement using the Intellij IDEA IDE : 
 
 [[images/im_idea.jpg]]
 	
 	
-This library is meant and designed as a tool, both to experiment/design and learn. 
+This library is meant and designed as an exploration tool, both to experiment/design and learn.
 
 
 
