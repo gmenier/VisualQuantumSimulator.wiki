@@ -4,6 +4,30 @@ VQS (Visual Quantum Simulator) is an universal Schrödinger full state Quantum S
 
 Dependencies are minimal: no huge linear algebra library is needed (it uses pdfbox to provide pdf output of the trace - so you can print your design and study it at your own pace - a pen&coffee is a great option).
 
+The DSL is designed to mimic as possible the wire used in the Quantum algorithms : 
+
+Let 'rr' be a Quantum register named, the character '-' (minus) is the timeline for the operators.
+
+So, for instance, 
+
+	rr - X()
+	
+applies X (same as Not) on all the Qbits of the register.
+
+	rr - X(0)
+	
+applies X only on the QBit number (#) 0.
+
+You may chain the gate, adding operators left to right this way : 
+
+	rr - Y() - X(2) - X(1) - C( X(3), 0 ) 
+	
+C( X(3), 0 ) is a CNot inverting the Qbit #3 with the QBit #0 as controler.
+
+For instance, the Swap operator performed on a register of 2 Qbit is expressed by : 
+
+	rr - C(X(0),1) - C(X(1),0) - C(X(0),1)
+
 Let's see one simple example : 
 
         import Vqs._
