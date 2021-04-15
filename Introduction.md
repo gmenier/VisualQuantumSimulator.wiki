@@ -148,7 +148,7 @@ The inner blue circle has a surface proportional to the probability.  The clock 
 
 A circle becomes red when the probability amplitude changes at the current step.
 
-When a measure is performed (by <()), given the result, some states become impossible (the register's state collapse) :
+When a measure is performed (by <()), given the result, some states become impossible (the register's state collapses) :
 
 [[images/im_circle3.jpg]]
 
