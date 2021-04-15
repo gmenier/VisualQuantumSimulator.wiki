@@ -48,7 +48,7 @@ If you want to try this, create a main.scala file with :
 		
 You'll get the following output : 
 
-[[images/im1.jpg]]
+[[images/im_1.jpg]]
 
 Let's try something more elaborate (the classical state teleportation) : 
 
