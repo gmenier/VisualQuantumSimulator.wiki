@@ -14,7 +14,7 @@ Features :
 
 * Based on a very limited set of classes (no huge linear algebra libraries).
 
-* Designed as a Scala DSL 
+* Designed as a Scala DSL.
 
 For a more detailled overview, jump to 
 [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/Introduction)
