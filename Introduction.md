@@ -107,6 +107,15 @@ When a measure is performed (by <()), given the result, some states become impos
 
 There are other (increasing) ways of depicting the states (see the documentation).
 
+[[images/im_flower.jpg]]
+This pictures the phases of the possible measures of a 4 Qbits registers after performing a Quantum Fourier Transform.
+
+VQS let you output the full trace (including the pictures generated) to a pdf file.
+
+The classical Quantum Gates are of course provided, but you can craft you own and add it to the simulator. 
+
+VQS has some functionnal constructs to expand the set of operations.
+
 
 
 
