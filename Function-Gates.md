@@ -74,7 +74,7 @@ So you can build your own parametrized macro instructions.
       rr - F("QFT",  qft(myParam=25), "qft1", skipTrace = true) // step inside if true
 	  
 	  
-## **Example** (easier than the Quantum Fourier Transform) Building a Swap.
+## **Example** : Building a custom Swap.
 
 Swap is already a working operator in VQS. But let's say you want to craft your own : 
 
