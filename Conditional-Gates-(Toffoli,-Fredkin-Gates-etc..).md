@@ -8,7 +8,7 @@ The most common conditional gate is the CNot :
     println(rr.render)
     rr.end()
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/cnot.jpg)
+[[images/cnot.jpg]]
 
 You can express any conditional **op** with a **conditional QBit** using the scheme : 
 
@@ -30,7 +30,7 @@ For instance :
     println(rr.render)
     rr.end()
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/crx.jpg)
+[[images/cnot1.jpg]]
 
 For many conditional QBit, use CL (C with a List) : 
 
@@ -38,9 +38,9 @@ For many conditional QBit, use CL (C with a List) :
     import Vqs.operators._
 
     val rr = QReg(3)
-    rr - CL( Rx(2,45), List(0,1) )
+    rr - CL( Rx(1,45), List(0,2) )
     println(rr.render)
     rr.end()
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/clrx.jpg)
+[[images/cnot2.jpg]]
 
