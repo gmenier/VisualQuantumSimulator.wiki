@@ -32,7 +32,7 @@ For instance :
 
 [[images/cnot1.jpg]]
 
-For many conditional QBit, use CL (C with a List) : 
+For many conditional QBits (such as Toffoli), use CL (C with a List) : 
 
     import Vqs._
     import Vqs.operators._
@@ -44,3 +44,14 @@ For many conditional QBit, use CL (C with a List) :
 
 [[images/cnot2.jpg]]
 
+Friedkin Gate (note the red lower case 'x'): 
+
+	import Vqs._
+    import Vqs.operators._
+
+    val rr = QReg(3)
+    rr - C( Swap(1,2), 0 )
+    println(rr.render)
+    rr.end()
+
+ [[images/friedkin.jpg]]
