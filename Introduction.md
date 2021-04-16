@@ -190,7 +190,7 @@ Vqs can be used as any Scala or Java library, but it as been specificaly designe
 [[images/im_idea.jpg]]
 	
 	
-This library is meant and designed as an exploration tool, both to experiment/design and learn.
+	
 
 
 
