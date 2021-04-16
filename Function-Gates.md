@@ -46,29 +46,16 @@ In the previous line, a predefined function QOperator.qft is used. You can find 
 
 You can use this definition in your design, with a **Function Gate** : 
 
-    rr - F("QFT",  qft, "qft1", true)
-
-This generates the following quantum circuit : 
+    rr - F(name = "QFT",  fun = qft, msg = "qft1", expand = true)
 
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
+**name** : the first argument ("QFT") is the name of the function (it appears in the output of the circuit in the trace)
 
-So, in
+**fun** : the second argument is the function to call to build the algorithm. Note that thisR is provided as the register's context. 
 
-    rr - F("QFT",  qft, "qft1", true)
+**msg** :the third argument is a message to display.
 
-the first argument ("QFT") is the name of the function (it appears in the output of the circuit in the trace)
-the second argument is the function to call (as Scala is a functionnal language)
-the third argument is a comment to display (again, see the output of the circuit above).
-If you want to draw the inner circuit, the last argument should be true : 
-
-![](http://gildas.mezzotint.fr/export/wiki_qsim/qft.jpg)
-
-With no last arguments (or false), the function will unfold : 
-
-    rr - F("QFT",  qft, "qft1") // or rr - F("QFT",  qft, "qft1", expand = false)
-
-![](http://gildas.mezzotint.fr/export/wiki_qsim/qftunfold.jpg)
+**expand** should be true to display the inside algorithm.
 
 This feature let you use this process to build your own macro instructions or macro circuits.
 
@@ -82,11 +69,8 @@ let you send your param this way
 
 So you can build your own parametrized macro instructions.
 
-There is a last 'hidden' argument.
+**skipTrace** can be used to trigger (or not) the step-by-step trace : 
 
-With the previous call, a trace would output a report for each gate of the function. Sometimes, you don't want to trace the inner details of your own macros, so you just want to skip the trace this way : 
-
-
-      rr - F("QFT",  qft(myParam=25), "qft1", skipTrace = true)
+      rr - F("QFT",  qft(myParam=25), "qft1", skipTrace = true) // step inside if true
 
 
