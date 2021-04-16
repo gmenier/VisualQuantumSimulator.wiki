@@ -72,5 +72,73 @@ So you can build your own parametrized macro instructions.
 **skipTrace** can be used to trigger (or not) the step-by-step trace : 
 
       rr - F("QFT",  qft(myParam=25), "qft1", skipTrace = true) // step inside if true
+	  
+	  
+**Example** (easier than the Quantum Fourier Transform) Building a Swap.
+
+Swap is already a working operator in VQS. But let's say you want to craft your own : 
+
+First, you'll have to define a function that place the require operators in the current register.
+
+Since you have to specify two parameters (the two QBits to swap), you need two parameters. 
+
+Scala can express curryfication in a very easy way, so, this is the definition : 
+
+	
+	def mSwap(first : Int, second : Int)(thisR: QReg): Unit = {
+	
+thisR provides the access to the current QReg.
+
+Then, you'll have to check that the parameters are in the acceptable range : 
+
+          // check the params
+          if ((first <0) || (first>=thisR.nbQbits) || (second <0) || (second >=thisR.nbQbits) ||
+             (second == first)
+          ) QReg.notifyError("incorrects positions for the customSwap")
+          // note that notifyError prints a msg and exit(1) immmediatly
+
+QReg.notifyError prints an error and stops the program (System.exit(1))
+
+Then, you may add your gates to the current Quantum Register : 
+
+	thisR - C(Not(first), second) - C(Not(second),first) - C(Not(first), second)
+	
+And that's it.
+
+So, This is an example of use : 
+
+        import Vqs._
+        import Vqs.operators._
+
+        def mSwap(first : Int, second : Int)(thisR: QReg): Unit = {
+          if ((first <0) || (first>=thisR.nbQbits) || (second <0) || (second >=thisR.nbQbits) ||
+             (second == first)
+          ) QReg.notifyError("incorrects positions for the customSwap")
+          thisR - C(Not(first), second) - C(Not(second),first) - C(Not(first), second)
+        } // mSwap
+
+
+        val rr = QReg(4)
+        rr - F("mySwap03", mSwap(0,3), expand = true)
+        rr - F("mySwap01", mSwap(0,1), expand = true)
+        rr - F("mySwap12", mSwap(1,2), expand = true)
+
+        println(rr.render)
+        rr.end()
+
+And the resulting algorithm (expanded with expand = true) : 
+
+[[images/myswap1.jpg]]
+
+with expand = false : 
+
+        rr - F("mySwap03", mSwap(0,3), expand = true)
+        rr - F("mySwap01", mSwap(0,1))  // by default, expand = false
+        rr - F("mySwap12", mSwap(1,2), expand = true)
+
+
+[[images/myswap2.jpg]]
+
+
 
 
