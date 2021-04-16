@@ -126,11 +126,11 @@ So, This is an example of use :
         println(rr.render)
         rr.end()
 
-And the resulting algorithm (expanded with expand = true) : 
+And the resulting algorithm (expanded with **expand = true**) : 
 
 [[images/myswap1.jpg]]
 
-with expand = false : 
+with **expand = false** : 
 
         rr - F("mySwap03", mSwap(0,3), expand = true)
         rr - F("mySwap01", mSwap(0,1))  // by default, expand = false
