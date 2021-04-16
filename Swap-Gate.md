@@ -14,8 +14,7 @@ Exchanges two QBits
     println(rr.render) // displays the circuit
     rr.end()
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/swap.jpg)
-
+[[images/swap.jpg]]
 
 
 
