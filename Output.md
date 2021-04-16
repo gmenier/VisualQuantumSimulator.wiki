@@ -2,7 +2,7 @@ Vqs offers many ways to display the state of the register.
 
 ## Circle State
 
-**rr.drawCircleImage** outputs a qft.png image in the vqsimages directory.
+**rr.drawCircleImage** outputs a qft.png image in the **vqsimages** directory.
 
 [[images/qftflower.jpg]]
 
@@ -27,30 +27,28 @@ Top Left 'phase norm' is the normalizing state for the phases.
 
 **rr.render** outputs an ascii text with ANSI colors :
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/render.jpg)
+[[images/ansi.jpg]]
 
-      val rr: QReg = QReg(4)
-      rr.init(1)
-      rr - F("QFT",  QOperator.qft, "qft", expand = true, skipTrace = true) // note 'expand=true'
-      println(rr.render)
-      rr.end()
 
-You can also have a version without ANSI code and with an ASCII set of characters : 
+**rr.renderWithoutAnsi** outputs a minimalistic rendering : 
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/renderwithout.jpg)
+[[images/without.jpg]]
 
-      val rr: QReg = QReg(4)
-      rr.init(1)
-      rr - F("QFT",  QOperator.qft, "qft", expand = true, skipTrace = true) // note 'expand=true'
-      println(rr.renderWithoutAnsi)
-      rr.end()
+Using the config **QReg.setDefaultUseASCII()** and **QReg.setDefaultUseNoASCII()**, you can switch on/off the rendering of ASCII set of characters.
+	
+for instance : 
 
-## Trace output
+[[images/ascii.jpg]]
+
+
+
+## **Trace output**
 
 The trace mod outputs pictures in the vqsimages directory as well as step by step schematics.
 
     val rr: QReg = QReg(1)
-    rr.trace(1)
+	
+    rr.trace(1) // triggers the trace
 
     rr.init(1)
 
