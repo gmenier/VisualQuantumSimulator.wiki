@@ -74,7 +74,7 @@ So you can build your own parametrized macro instructions.
       rr - F("QFT",  qft(myParam=25), "qft1", skipTrace = true) // step inside if true
 	  
 	  
-**Example** (easier than the Quantum Fourier Transform) Building a Swap.
+## **Example** (easier than the Quantum Fourier Transform) Building a Swap.
 
 Swap is already a working operator in VQS. But let's say you want to craft your own : 
 
@@ -97,7 +97,7 @@ Then, you'll have to check that the parameters are in the acceptable range :
           ) QReg.notifyError("incorrects positions for the customSwap")
           // note that notifyError prints a msg and exit(1) immmediatly
 
-QReg.notifyError prints an error and stops the program (System.exit(1))
+**QReg.notifyError** prints an error and stops the program (System.exit(1))
 
 Then, you may add your gates to the current Quantum Register : 
 
