@@ -12,7 +12,7 @@ Most of the operators need the number of the involved QBit in the register (star
     rr.end()
 
     
-![](http://gildas.mezzotint.fr/export/wiki_qsim/ch.jpg)
+[[images/h1.jpg]]
 
 Applies **H** only on the second QBit (#1). 
 
@@ -24,7 +24,7 @@ Or, you may write :
 
        rr - H(All)
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/cha.jpg)
+[[images/hall.jpg]]
 
 ## **Not or X(#QBit) or X() or X(All)**
 
@@ -40,13 +40,13 @@ Note that you can also use **Not** instead of **X**:
     println(rr.render)
     rr.end()
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/x0.jpg)
+[[images/x0.jpg]]
 
 ## **Bit and Phase Flip : Y(#QBit) or Y() or Y(All)**
 
       rr - Y(2)
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/cy2.jpg)
+[[images/y2.jpg]]
 
 ## **Phase Flip : Z(#QBit) or Z() or Z(All)**
 
@@ -58,7 +58,7 @@ Note that you can also use **Not** instead of **X**:
     println(rr.render)
     rr.end()
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/z02.jpg)
+[[images/z02.jpg]]
 
 ## **S(#QBit) or S() or S(All)**
 is a Phase (**Z**) of **90°**
@@ -71,7 +71,7 @@ is a Phase (**Z**) of **90°**
     println(rr.render)
     rr.end()
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/s.jpg)
+[[images/s3.jpg]]
 
 ## **mS(#QBit) or mS() or mS(All)**
 is a Phase (**Z**) of **-90°**
@@ -86,30 +86,30 @@ is a Phase (**Z**) of **-90°**
     rr.end()
 
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/ms.jpg)
+[[images/ms3.jpg]]
 
 ## **T(#QBit) or T() or T(All)**
 is a Phase (**Z**) of **45°**
 
       rr - T(3)
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/t.jpg)
+[[images/t3.jpg]]
 
 ## **mT(#QBit) or mT() or mT(All)**
 is a Phase (**Z**) of **-45°**
 
       rr - mT(3)
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/mt.jpg)
+[[images/mt3.jpg]]
 
 ## **Rx(#QBit, angle) or Rx(All, angle) or Rx(angle = )**
 is a **X** rotation. 
 
       rr - Rx(0,45)
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/rx.jpg)
+[[images/rx0.jpg]]
 
-Angle is degrees : if you want to use radians, it is possible to switch using the following instructions : 
+Default Angle settings is degrees : if you want to use radians, it is possible to switch using the following instructions : 
 
       rr.setDegrees()
 
@@ -121,7 +121,7 @@ is a **Y** rotation
 
       rr - Ry(0, 90)
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/ry.jpg)
+[[images/ry0.jpg]]
 
 ## **Rz(#QBit, angle) or Rz(All, angle)**
 is a **Z** rotation
@@ -129,7 +129,7 @@ is a **Z** rotation
 
       rr - Rz(0, 45)
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/rz.jpg)
+[[images/rz0.jpg]]
 
 
 
