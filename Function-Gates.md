@@ -8,7 +8,7 @@ Some gates or circuits are generated using a classical building algorithm. This 
     println(rr.render)
     rr.end()
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/qft1.jpg)
+[[images/func0.jpg]]
 
 You can expand the circuit : 
 
@@ -20,7 +20,7 @@ You can expand the circuit :
     println(rr.render)
     rr.end()
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/qft2.jpg)
+[[images/func1.jpg]]
    
 The gate F is not really a standard Quantum Gate : it calls a function written in Scala. This function uses the current QReg as parameter and applies the operator (including other F) on it.
 
