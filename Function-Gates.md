@@ -87,7 +87,7 @@ Scala can express curryfication in a very easy way, so, this is the definition :
 	
 	def mSwap(first : Int, second : Int)(thisR: QReg): Unit = {
 	
-thisR provides the access to the current QReg.
+**thisR** provides the access to the current QReg.
 
 Then, you'll have to check that the parameters are in the acceptable range : 
 
