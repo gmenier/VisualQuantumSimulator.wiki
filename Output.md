@@ -138,4 +138,20 @@ This will change the output of the pictures :
  
  The light outer circle shows that the Not is only in action on the MSB Qbit.
  
+ This is applicable to Toffoli etc..
+ 
+         import Vqs._
+        import Vqs.operators._
+
+        QReg.setDefaultDrawBitCircles()
+
+        val rr: QReg = QReg(4)
+
+        rr.trace(4) // triggers the trace
+        rr.init(1)
+        rr - CL( Not(1),List(0,3,2))
+        rr.end()
+
+[[images/ttrmore.png]]
+ 
 
