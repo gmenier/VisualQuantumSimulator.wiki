@@ -136,5 +136,6 @@ This will change the output of the pictures :
  
  A small white circle on the LSB inner circle points to the controller. When the small circle is white, it means that the controller is one, and enables the Not.
  
+ The light outer circle shows that the Not is only in action on the MSB Qbit.
  
 
