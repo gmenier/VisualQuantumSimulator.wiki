@@ -86,6 +86,7 @@ After H, there is a Pi local phase. The inner blue circle is the probability as 
 
 The outer light blue circle is the square root of this value (it is sometimes more readable than the regular value, so both are displayed).
 
-rr.trace(1) means only one line of circles. 
+rr.trace(1) means only one line of circles. The small line top left shows the counterclock wise configuration of the angle display.
+
 
 
