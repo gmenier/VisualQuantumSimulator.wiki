@@ -118,5 +118,14 @@ This will change the output of the pictures :
 
 [[images/ttr1.png]]
 
+ The inner circle alternate between red (0) and green (1) : it is the Least Significant Bit (LSB) or the bit for the basis of the first QBit.
+ 
+ The outer circle depicts the Most Significant Bit (0 = Red, 1 = Green).
+ 
+ Both are dark red and dark green in this first step. They light up when a state has changed.
+ 
+ [[images/ttr2.png]]
+ 
+ [[images/ttr3.png]]
  
 
