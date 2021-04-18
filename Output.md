@@ -162,5 +162,5 @@ In the following example :
  
 The Swap 0 <-> 1 (on basis of course) is only active when the QBit #2 and #3 are 1.
 
-[[ttrswap.png]]
+[[images/ttrswap.png]]
 
