@@ -156,4 +156,20 @@ This will change the output of the pictures :
 
 In the previous screencapture, not all the mini circles are lit, so the Not is not active on the QBit #1.
 
+The following example involves a conditionnal swap : 
+
+        import Vqs._
+        import Vqs.operators._
+
+        QReg.setDefaultDrawBitCircles()
+
+        val rr: QReg = QReg(4)
+
+        rr.trace(4) // triggers the trace
+        rr.init(1)
+        rr - CL( Swap(0,1),List(2,3))
+        rr.end()
+		
+[[images/ttrswap.png]]
+
 
