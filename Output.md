@@ -172,4 +172,6 @@ The following example involves a conditionnal swap :
 		
 [[images/ttrswap.png]]
 
+Empty circles (or black circles) stand for impossible states, so no changes occur.
+But, the drawing show that, should the state be possible, it could change the amplitude of probability of the state 13 and of the state 14.
 
