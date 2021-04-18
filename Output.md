@@ -122,7 +122,7 @@ This will change the output of the pictures :
  
  The outer circle depicts the Most Significant Bit (0 = Red, 1 = Green).
  
- Both are dark red and dark green in this first step. They light up when a state has changed.
+ Both are dark red and dark green in this first step. They light up when a state is involved (but may not change).
  
  [[images/ttr2.png]]
  
