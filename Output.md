@@ -173,5 +173,28 @@ The following example involves a conditionnal swap :
 [[images/ttrswap.png]]
 
 Empty circles (or black circles) stand for impossible states, so no changes occur.
-But, the drawing show that, should the state be possible, it could change the amplitude of probability of the state 13 and of the state 14.
+But, the drawing shows that, should the states be possible (have a non zero value), it could change the amplitude of probability of the state 13 and of the state 14.
 
+## **Measurements**
+
+A measure collapse the possible states : 
+
+        import Vqs._
+        import Vqs.operators._
+
+        QReg.setDefaultDrawBitCircles()
+
+        val rr: QReg = QReg(2)
+
+        rr.trace(2) // triggers the trace
+        rr.init(1)
+        rr - H()
+        rr - <(0)
+        rr.end()
+		
+The outputs are (for instance, since it depends on the outcome of <(0)) : 
+
+[[images/t0.png]]
+[[images/t1.png]]
+[[images/t2.png]]
+[[images/t3.png]]
