@@ -130,7 +130,7 @@ This will change the output of the pictures :
  
  This drawing is usefull when it comes to CNOT : 
  
- [[images//ttrcnot.png]]
+ [[images/ttrcnot.png]]
  
  A C(Not(#1), #0) is a CNot performing on the MSB Qbit, and controlled by the LSB.
  
