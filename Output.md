@@ -156,11 +156,4 @@ This will change the output of the pictures :
 
 In the previous screencapture, not all the mini circles are lit, so the Not is not active on the QBit #1.
 
-In the following example : 
-
-		rr - CL( Swap(0,1),List(2,3))
- 
-The Swap 0 <-> 1 (on basis of course) is only active when the QBit #2 and #3 are 1.
-
-[[images/ttrswap.png]]
 
