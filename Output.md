@@ -46,19 +46,44 @@ for instance :
 
 The trace mod outputs pictures in the vqsimages directory as well as step by step schematics.
 
+    import Vqs._
+    import Vqs.operators._
+
     val rr: QReg = QReg(1)
-	
+
     rr.trace(1) // triggers the trace
+    rr.init(1) // init the Register to the value 1 
+    rr - H() // performs Hadamard
+    rr.end() // end
 
-    rr.init(1)
+outputs the following steps in the console : 
 
-    rr - H()
+[[images/tr1.png]]
 
-    rr.end()
+The only possible measurement is |0> so the only visible value under 'V' is 0.
 
-outputs the following pictures in vqsimages : 
+The blue bar Proba is the probability to measure |0>, a+ib is the complex amplitude of probability. Then the Polar/Euler.
 
-![](http://gildas.mezzotint.fr/export/wiki_qsim/trace0.jpg)
+[[images/tr2.png]]
+
+rr.init changes the probability, only |1> is possible then.
+
+[[images/tr3.png]]
+
+After rr - H, the local phase is depicted as a yellow bar. 1/v2 is 1/SquareRoot(2)
+
+For each steps, you'll find the following pictures in vqsimages : 
+
+[[images/ptr1.png]]
+
+[[images/ptr2.png]]
+
+Red circle pinpoints the states which amplitude of probability may have changed at this step.
+
+[[images/ptr3.png]]
+
+After H, there is a Pi local phase.
+
 
 rr.trace(1) triggers the start of the trace. '1' means the states will be drawn on one line.
 The first image (trace_0.png) is the QRegister right at the start.
