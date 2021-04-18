@@ -198,3 +198,7 @@ The outputs are (for instance, since it depends on the outcome of <(0)) :
 [[images/t1.png]]
 [[images/t2.png]]
 [[images/t3.png]]
+
+Here, the outcome of the measurement of Qbit #0 is of course 0 : 
+
+[[images/r0.png]]
