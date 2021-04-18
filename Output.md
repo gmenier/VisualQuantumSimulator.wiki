@@ -128,4 +128,13 @@ This will change the output of the pictures :
  
  [[images/ttr3.png]]
  
+ This drawing is usefull when it comes to CNOT : 
+ 
+ [[images//ttrcnot.png]]
+ 
+ A C(Not(#1), #0) is a CNot performing on the MSB Qbit, and controlled by the LSB.
+ 
+ A small white circle on the LSB inner circle points to the controller. When the small circle is white, it means that the controller is one, and enables the Not.
+ 
+ 
 
