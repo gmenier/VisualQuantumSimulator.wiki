@@ -40,13 +40,13 @@ You can clone the project or use the prebuilt **vqs.jar**
 
 You'll need Scala (and Java of course) and sbt (+ Git). You can clone the repository : 
 
-	**git clone https://github.com/gmenier/VisualQuantumSimulator.git**
+	git clone https://github.com/gmenier/VisualQuantumSimulator.git
 	
 then 
 	
-	**cd VisualQuantumSimulator**
-	**sbt compile**
-	**sbt run**
+	cd VisualQuantumSimulator
+	sbt compile
+	sbt run
 	
 You can edit **src/main/scala/main.scala**
 
@@ -57,7 +57,7 @@ A precompiled jar is available (see vqs.jar) and is all that is really needed.
 
 Just download it, make you main scala file (for instance **main.scala**), and : 
 
-	**scala -classpath "*.jar" main.scala**
+	scala -classpath "*.jar" main.scala
 
 
 (if you are using Windows, I advise the use of **conEmu**)
