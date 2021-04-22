@@ -34,6 +34,8 @@ For instance, the Swap operator performed on a register of 2 Qbit is expressed b
 	
 ## Installing VQS ##
 
+You can clone the project or use the enclosed vqs.jar
+
 **Clone the project**
 
 You'll need Scala (and Java of course) and sbt (+ Git). You can clone the repository : 
