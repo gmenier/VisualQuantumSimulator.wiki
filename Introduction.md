@@ -34,7 +34,7 @@ For instance, the Swap operator performed on a register of 2 Qbit is expressed b
 	
 ## Installing VQS ##
 
-** Clone the project **
+**Clone the project**
 
 You'll need Scala (and Java of course) and sbt (+ Git). You can clone the repository : 
 
@@ -49,7 +49,7 @@ then
 You can change src/main/scala/main.scala
 
 
-** Use the jar **
+**Or use (only) a jar**
 
 A precompiled jar is available (see vqs.jar) and is all that is really needed. 
 
@@ -60,7 +60,7 @@ Just download it, make you main scala file (for instance **main.scala**), and :
 
 (if you are using Windows, I advise the use of conEmu)
 
-** Example **	
+**Example**	
 	
 Create a main.scala file with : 
 
