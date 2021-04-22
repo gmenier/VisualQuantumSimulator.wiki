@@ -16,5 +16,12 @@ It features :
 
 * Designed as a Scala DSL 
 
-For a more detailled overview, jump to 
+Libraries dependencies :
+ 
+* org.apache.pdfbox
+* commons-logging
+* org.scalatest
+
+
+For a more detailled overview / setup, jump to 
 [Introduction](https://github.com/gmenier/VisualQuantumSimulator/wiki/Introduction)
