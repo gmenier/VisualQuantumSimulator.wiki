@@ -31,7 +31,38 @@ For instance, the Swap operator performed on a register of 2 Qbit is expressed b
 	rr - C(X(0),1) - C(X(1),0) - C(X(0),1)
 	
 	
-If you want to try this, create a main.scala file with : 
+	
+## Installing VQS ##
+
+** Clone the project **
+
+You'll need Scala (and Java of course) and sbt (+ Git). You can clone the repository : 
+
+	git clone https://github.com/gmenier/VisualQuantumSimulator.git
+	
+then 
+	
+	cd VisualQuantumSimulator 
+	sbt compile
+	sbt run
+	
+You can change src/main/scala/main.scala
+
+
+** Use the jar **
+
+A precompiled jar is available (see vqs.jar) and is all that is really needed. 
+
+Just download it, make you main scala file (for instance **main.scala**), and : 
+
+	scala -classpath "*.jar" main.scala
+
+
+(if you are using Windows, I advise the use of conEmu)
+
+** Example **	
+	
+Create a main.scala file with : 
 
 		object main {
 		def main(args: Array[String]): Unit = {
@@ -39,6 +70,8 @@ If you want to try this, create a main.scala file with :
 			import Vqs._
 			import Vqs.operators._
         
+		    QReg.setDefaultUseASCII() // required for classical console output
+			
 			val rr = QReg(2)
 			rr - C(X(0),1) - C(X(1),0) - C(X(0),1)
 			println(rr.render)
@@ -56,6 +89,8 @@ Let's try something more elaborate (the classical state teleportation) :
         import Vqs.complex.QComplex
         import Vqs.operators._
 
+        QReg.setDefaultUseASCII() // required for classical output console
+		
         val rr: QReg = QReg(3) // A 3 Qbits register
 
         val bob   = 0 // Bob is the Qbit #0
