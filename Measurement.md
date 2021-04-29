@@ -32,5 +32,5 @@ But, of course, in a simulator, you can.
 
 For instance, **rr(n)** returns the complex number for the state n (as a **Vqs.complex.QComplex**)
 
-(in Progress) You may also get the state of a QBit using **rr.peekQBitState(numQbit : Int, phasenorm : Boolean = true)** to get a couple of complex number. It is of course not possible on untangled QBits.
+(in Progress) You may also get the state of a QBit using **rr.peekQBitState(numQbit : Int, phasenorm : Boolean = true)** to get a couple of complex number. It is of course only possible on untangled QBits.
 Samewise with **pokeQBitState** to change the state of a QBit. 
