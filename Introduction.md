@@ -26,7 +26,7 @@ You may chain the quantum gates, adding operators left to right this way :
 	
 C(X(3),0) is a CNot inverting the Qbit #3 with the QBit #0 as controler.
 
-For instance, the Swap operator performed on a register of 2 Qbit is expressed by : 
+For instance, the Swap operator performed on a register of 2 Qbits is expressed by : 
 
 	rr - C(X(0),1) - C(X(1),0) - C(X(0),1)
 	
