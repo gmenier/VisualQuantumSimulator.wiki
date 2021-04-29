@@ -1,4 +1,4 @@
-VQS (Visual Quantum Simulator) is an universal Schrödinger full state Quantum Simulator, designed as a DSL.
+VQS (Visual Quantum Simulator) is an universal Schrödinger full state Quantum Simulator, designed as a Scala DSL.
 
 [[images/im_qft.jpg]]
 

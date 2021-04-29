@@ -140,7 +140,7 @@ This will change the output of the pictures :
  
  This is applicable to Toffoli etc..
  
-         import Vqs._
+        import Vqs._
         import Vqs.operators._
 
         QReg.setDefaultDrawBitCircles()
@@ -199,6 +199,6 @@ The outputs are (for instance, since it depends on the outcome of <(0)) :
 [[images/t2.png]]
 [[images/t3.png]]
 
-Here, the outcome of the measurement of Qbit #0 is of course 0 : 
+Here, the outcome of the measurement of Qbit #0 is (of course) 0 : 
 
 [[images/r0.png]]
