@@ -21,6 +21,7 @@ Libraries dependencies :
 * org.apache.pdfbox
 * commons-logging
 * org.scalatest
+* tuProlog
 
 
 For a more detailled overview / setup, jump to 
