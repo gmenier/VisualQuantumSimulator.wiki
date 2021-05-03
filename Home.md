@@ -21,7 +21,7 @@ Libraries dependencies :
 * org.apache.pdfbox
 * commons-logging
 * org.scalatest
-* tuProlog
+* tuProlog (necessary for the rx/rh expansion)
 
 
 For a more detailled overview / setup, jump to 
