@@ -21,7 +21,9 @@ Libraries dependencies :
 * org.apache.pdfbox
 * commons-logging
 * org.scalatest
-* tuProlog (necessary for the zx/zh expansion)
+
+JNI : 
+* SWI Prolog (necessary for the zx/zh expansion)
 
 
 For a more detailled overview / setup, jump to 
