@@ -5,7 +5,7 @@
 
 VQS is an universal Schrödinger full state quantum simulator. 
 
-It features : 
+Featuring : 
 * many trace views to help you get a graphical glimpse of internal processes involved in quantum computations step by step.
 
 * Add your own gates or processes
